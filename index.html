@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Evening Keynote — Nuela | 7 Mayo 2026, Madrid</title>
+    <meta name="description" content="150 líderes educativos. Un escenario icónico en Madrid. El lanzamiento nacional de la plataforma que unifica la gestión escolar con IA nativa. Solicita tu invitación.">
+    <meta property="og:title" content="The Evening Keynote — Nuela | 7 Mayo 2026">
+    <meta property="og:description" content="150 líderes educativos. Un escenario icónico en Madrid. El lanzamiento de la plataforma todo-en-uno con IA nativa.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="assets/nuela_logo.png">
+    <link rel="preconnect" href="https://api.fontshare.com">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@900,800,700,500,400,300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+    <script>if('scrollRestoration' in history)history.scrollRestoration='manual';window.scrollTo(0,0);</script>
+    <style>
+:root{--black:#050507;--surface:#0c0c10;--surface-alt:#111116;--card:#16161c;--border:rgba(255,255,255,0.06);--border-focus:rgba(99,91,255,0.5);--text:#f0eef5;--text-muted:#8a879a;--text-dim:#5a576a;--accent:#635BFF;--accent-hover:#7b74ff;--accent-glow:rgba(99,91,255,0.35);--accent-soft:rgba(99,91,255,0.08);--green:#34d399;--green-soft:rgba(52,211,153,0.1);--amber:#f59e0b;--amber-soft:rgba(245,158,11,0.1);--font:'Satoshi',system-ui,-apple-system,sans-serif;--ease-out:cubic-bezier(0.16,1,0.3,1)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{background:var(--black);color:var(--text-muted);font-family:var(--font);font-size:16px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}.hidden{display:none!important}
+.container{max-width:1140px;margin:0 auto;padding:0 clamp(1.25rem,4vw,2.5rem)}.accent{color:var(--accent)}.text-center{text-align:center}
+h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-height:1.08}
+.section-label{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem}
+.section-title{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1.5rem}
+.section-desc{font-size:1.15rem;max-width:620px;margin:0 auto;line-height:1.65}
+
+/* Reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.rv.on{opacity:1;transform:translateY(0)}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}.rv.d5{transition-delay:.4s}
+
+/* Nav */
+.nav{position:fixed;top:0;left:0;width:100%;z-index:900;padding:1.15rem clamp(1.5rem,4vw,4rem);display:flex;justify-content:space-between;align-items:center;background:rgba(5,5,7,.75);backdrop-filter:blur(24px) saturate(1.4);-webkit-backdrop-filter:blur(24px) saturate(1.4);border-bottom:1px solid var(--border)}
+.nav-logo{height:32px;opacity:.9}.nav-right{display:flex;align-items:center;gap:1.5rem}
+.lang{position:relative;display:flex;align-items:center;gap:.35rem;cursor:pointer;color:var(--text-muted);font-weight:600;font-size:.85rem;padding:.4rem .6rem;border-radius:8px;transition:all .25s;user-select:none}
+.lang:hover{color:var(--text);background:rgba(255,255,255,.04)}.lang .material-symbols-outlined{font-size:1.1rem}.lang .chevron{transition:transform .3s;font-size:1rem}.lang.open .chevron{transform:rotate(180deg)}
+.lang-dd{position:absolute;top:calc(100% + 6px);right:0;min-width:110px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.35rem;opacity:0;transform:translateY(6px);pointer-events:none;transition:all .25s;z-index:910}
+.lang.open .lang-dd{opacity:1;transform:translateY(0);pointer-events:auto}
+.lang-opt{padding:.5rem .8rem;border-radius:7px;cursor:pointer;font-size:.85rem;font-weight:500;color:var(--text-muted);transition:all .2s}
+.lang-opt:hover{background:var(--accent-soft);color:var(--accent)}
+.nav-cta{font-family:var(--font);font-size:.82rem;font-weight:700;background:var(--accent);color:#fff;padding:.55rem 1.25rem;border-radius:999px;border:none;cursor:pointer;transition:all .3s var(--ease-out);white-space:nowrap}
+.nav-cta:hover{background:var(--accent-hover);transform:translateY(-1px);box-shadow:0 8px 24px var(--accent-glow)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:.5rem;justify-content:center;font-family:var(--font);font-weight:700;font-size:1rem;background:var(--accent);color:#fff;padding:1rem 2.8rem;border-radius:999px;border:none;cursor:pointer;transition:all .35s var(--ease-out)}
+.btn:hover{background:var(--accent-hover);transform:translateY(-2px);box-shadow:0 16px 40px -8px var(--accent-glow)}
+.btn-lg{font-size:1.1rem;padding:1.15rem 3.2rem}
+.btn-outline{background:transparent;color:var(--text-muted);border:1px solid rgba(255,255,255,.12);padding:.65rem 1.5rem;border-radius:999px;font-weight:600;cursor:pointer;font-family:var(--font);font-size:.9rem;transition:all .3s}
+.btn-outline:hover{color:var(--text);border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.03)}
+
+/* Hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:10rem 2rem 6rem;overflow:hidden;text-align:center}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(99,91,255,.12) 0%,transparent 70%),radial-gradient(ellipse 50% 50% at 80% 80%,rgba(99,91,255,.06) 0%,transparent 60%);pointer-events:none}
+.hero::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.015) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,black,transparent);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,black,transparent);pointer-events:none}
+.hero-inner{position:relative;z-index:2;max-width:820px}
+.hero-label{display:inline-flex;align-items:center;gap:.6rem;font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:.5rem 1.2rem;border-radius:999px;border:1px solid rgba(99,91,255,.15);margin-bottom:2.5rem}
+.hero-label .dot-live{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-size:clamp(3.2rem,7.5vw,6rem);line-height:1.02;margin-bottom:.3rem;letter-spacing:-.04em}
+.hero-date{display:block;font-size:clamp(1.1rem,2.5vw,1.5rem);font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--text-muted);margin-top:1.2rem;margin-bottom:2rem}
+.hero-sub{font-size:clamp(1rem,2vw,1.3rem);color:var(--text-muted);max-width:550px;margin:0 auto 3rem;line-height:1.6;font-weight:400}
+.countdown{display:flex;justify-content:center;gap:clamp(1rem,3vw,2rem);margin-top:3.5rem}
+.cd-block{text-align:center;min-width:64px}.cd-num{font-size:clamp(2rem,4vw,3rem);font-weight:900;color:var(--text);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.cd-label{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--text-dim);margin-top:.45rem}
+.cd-sep{font-size:clamp(1.5rem,3vw,2.2rem);color:var(--text-dim);font-weight:300;align-self:flex-start;padding-top:.2rem}
+
+/* Trust */
+.trust{padding:2.5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--surface)}
+.trust p{font-size:.85rem;font-weight:600;color:var(--text-dim);letter-spacing:.06em;text-transform:uppercase;text-align:center}
+
+/* Pillars */
+.pillars{padding:7rem 0}
+.pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+.pillar-card{background:var(--surface-alt);border:1px solid var(--border);border-radius:20px;padding:2.5rem 2rem;transition:all .4s var(--ease-out);position:relative;overflow:hidden}
+.pillar-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:opacity .4s}
+.pillar-card:hover{border-color:rgba(99,91,255,.15);transform:translateY(-4px)}.pillar-card:hover::before{opacity:1}
+.pillar-icon{width:48px;height:48px;display:flex;align-items:center;justify-content:center;background:var(--accent-soft);border-radius:12px;margin-bottom:1.5rem;color:var(--accent)}
+.pillar-icon .material-symbols-outlined{font-size:1.4rem}
+.pillar-card h3{font-size:1.25rem;margin-bottom:.75rem;font-weight:700}
+.pillar-card p{font-size:.95rem;line-height:1.6;color:var(--text-muted);margin-bottom:1.25rem}
+.pillar-tag{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:700;color:var(--green);background:var(--green-soft);padding:.35rem .85rem;border-radius:999px;border:1px solid rgba(52,211,153,.12)}
+.pillar-tag .material-symbols-outlined{font-size:.95rem}
+
+/* Ecosystem */
+.ecosystem{padding:8rem 0;position:relative;overflow:hidden}
+.ecosystem::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 20%,rgba(99,91,255,.07),transparent);pointer-events:none}
+.eco-hero-card{max-width:820px;margin:3rem auto;background:var(--surface-alt);border:1px solid var(--border);border-radius:24px;padding:clamp(2.5rem,5vw,4rem);position:relative;overflow:hidden;text-align:center}
+.eco-hero-card::before{content:'';position:absolute;top:-1px;left:-1px;right:-1px;bottom:-1px;border-radius:25px;background:conic-gradient(from 0deg,transparent,var(--accent),transparent 30%);animation:glowSpin 6s linear infinite;z-index:-1;opacity:.4}
+@keyframes glowSpin{to{transform:rotate(360deg)}}
+.eco-hero-card h3{font-size:clamp(1.8rem,3.5vw,2.8rem);margin-bottom:1.5rem}
+.eco-hero-card h3 .accent-glow{background:linear-gradient(135deg,var(--accent),var(--accent-hover));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.eco-hero-desc{font-size:1.1rem;line-height:1.65;color:var(--text-muted);margin-bottom:2.5rem;max-width:600px;margin-left:auto;margin-right:auto}
+.eco-curricula{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;padding-top:2rem;border-top:1px solid var(--border)}
+.eco-cur-tag{display:flex;align-items:center;gap:.5rem;font-size:.9rem;font-weight:700;color:var(--text)}
+.eco-cur-tag .material-symbols-outlined{color:var(--accent);font-size:1.2rem}
+.tool-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:3rem}
+.tool-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--surface-alt);border:1px solid var(--border);border-radius:999px;padding:.6rem 1.3rem;font-size:.92rem;font-weight:600;color:var(--text);transition:all .3s var(--ease-out)}
+.tool-pill:hover{border-color:rgba(99,91,255,.2);transform:translateY(-2px)}
+.tool-pill .material-symbols-outlined{font-size:1.1rem;color:var(--accent)}
+.eco-teaser{max-width:600px;margin:3rem auto 0;text-align:center;padding:2rem;border-radius:16px;background:linear-gradient(135deg,rgba(99,91,255,.06),rgba(99,91,255,.02));border:1px solid rgba(99,91,255,.1)}
+.eco-teaser p{font-size:1.1rem;color:var(--text);font-weight:600;line-height:1.5}
+.eco-teaser .teaser-hint{display:block;margin-top:.75rem;font-size:.9rem;font-weight:500;color:var(--accent)}
+
+/* Workshop tracks */
+.ws-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem;margin-bottom:2rem}
+.ws-card{background:var(--surface-alt);border:1px solid var(--border);border-radius:14px;padding:1.25rem 1.5rem;transition:all .3s var(--ease-out)}
+.ws-card:hover{border-color:rgba(99,91,255,.15);transform:translateY(-2px)}
+.ws-card h4{font-size:.95rem;font-weight:700;color:var(--text);margin-bottom:.35rem}
+.ws-card .ws-audience{font-size:.78rem;color:var(--accent);font-weight:600;margin-bottom:.5rem}
+.ws-card .ws-topics{font-size:.82rem;color:var(--text-dim);line-height:1.5}
+
+/* Agenda */
+.agenda{padding:7rem 0}.agenda-inner{max-width:700px;margin:3.5rem auto 0}
+.tl-item{display:flex;align-items:flex-start;gap:2rem;padding:1.5rem 0;border-bottom:1px solid var(--border);transition:all .3s}.tl-item:last-child{border-bottom:none}.tl-item:hover{padding-left:.5rem}
+.tl-time{flex-shrink:0;width:5rem;text-align:right;font-size:1.1rem;font-weight:700;color:var(--text-dim);font-variant-numeric:tabular-nums;padding-top:.1rem}.tl-time.hl{color:var(--accent)}
+.tl-dot{flex-shrink:0;width:10px;height:10px;margin-top:.45rem;border-radius:50%;background:var(--card);border:2px solid var(--text-dim);transition:all .35s}
+.tl-item:hover .tl-dot{border-color:var(--accent);background:var(--accent);box-shadow:0 0 12px var(--accent-glow)}
+.tl-dot.hl{background:var(--accent);border-color:var(--accent);box-shadow:0 0 12px var(--accent-glow)}
+.tl-content{font-size:1.1rem;font-weight:500;color:var(--text-muted)}.tl-content.hl{color:var(--text);font-weight:800;font-size:1.25rem}
+
+/* MIA */
+.mia-section{padding:8rem 0;background:var(--surface)}
+.mia-mockup{max-width:720px;margin:3.5rem auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:0 40px 80px -20px rgba(0,0,0,.5)}
+.mia-bar{background:var(--card);padding:1rem 1.5rem;display:flex;align-items:center;gap:.75rem;border-bottom:1px solid var(--border)}
+.mia-avatar{width:32px;height:32px;border-radius:8px}.mia-name{font-weight:800;font-size:.9rem;color:var(--text)}
+.mia-status-row{display:flex;align-items:center;gap:.35rem}.mia-dot-live{width:6px;height:6px;border-radius:50%;background:var(--green)}.mia-status-text{font-size:.7rem;color:var(--text-dim);font-weight:600}
+.mia-body{background:var(--surface-alt);padding:2rem;display:flex;flex-direction:column;gap:.85rem;min-height:340px}
+.bubble{max-width:80%;padding:.85rem 1.15rem;border-radius:14px;font-size:.92rem;font-weight:500;line-height:1.45}
+.b-ai{align-self:flex-start;background:var(--card);color:var(--text-muted);border-bottom-left-radius:4px;border:1px solid var(--border)}
+.b-user{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:4px}
+.bubble-rv{opacity:0;transform:translateY(10px)}.mia-section.anim .bubble-rv{animation:bubbleIn .35s var(--ease-out) forwards}
+@keyframes bubbleIn{to{opacity:1;transform:translateY(0)}}
+.mia-section.anim .bd1{animation-delay:.3s}.mia-section.anim .bd2{animation-delay:1.4s}.mia-section.anim .bd3{animation-delay:2.6s}.mia-section.anim .bd4{animation-delay:3.5s}.mia-section.anim .bd5{animation-delay:4.3s}
+
+/* Speaker */
+.speaker{padding:7rem 0}
+.speaker-grid{display:grid;grid-template-columns:auto 1fr;gap:3.5rem;align-items:center;max-width:800px;margin:3rem auto 0}
+.speaker-photo{width:180px;height:180px;border-radius:20px;object-fit:cover;border:2px solid var(--border);filter:grayscale(.2)}
+.speaker-info h3{font-size:1.6rem;margin-bottom:.25rem}.speaker-role{font-size:.9rem;color:var(--accent);font-weight:700;margin-bottom:1.25rem}
+.speaker-bio{font-size:1rem;line-height:1.7;color:var(--text-muted);margin-bottom:1.5rem}
+.speaker-quote{font-size:1.1rem;font-style:italic;color:var(--text);padding-left:1.25rem;border-left:3px solid var(--accent);line-height:1.5}
+
+/* Register */
+.register{padding:8rem 0 5rem;position:relative}
+.register::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(99,91,255,.05),transparent);pointer-events:none}
+.scarcity-banner{max-width:720px;margin:0 auto 2rem;display:flex;align-items:center;justify-content:center;gap:1rem;background:var(--amber-soft);border:1px solid rgba(245,158,11,.15);border-radius:14px;padding:1rem 1.5rem;text-align:center}
+.scarcity-banner .material-symbols-outlined{color:var(--amber);font-size:1.3rem;flex-shrink:0}
+.scarcity-banner p{font-size:.9rem;font-weight:600;color:var(--amber)}
+.reg-card{max-width:720px;margin:0 auto;background:var(--surface-alt);border:1px solid var(--border);border-radius:24px;padding:clamp(2rem,5vw,4rem);position:relative;z-index:2}
+.reg-context{color:var(--text-muted);font-size:1rem;margin-bottom:2.5rem}
+.progress-track{width:100%;height:3px;background:rgba(255,255,255,.04);border-radius:999px;margin-bottom:.75rem;overflow:hidden}
+.progress-fill{height:100%;width:33.33%;background:var(--accent);transition:width .4s ease;border-radius:999px}
+.step-labels{display:flex;justify-content:space-between;margin-bottom:2.5rem;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--text-dim)}
+.step-labels span.active{color:var(--accent)}
+.f-step{display:none;animation:stepIn .35s ease}.f-step.active{display:block}
+@keyframes stepIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.f-step-title{font-size:1.3rem;font-weight:800;color:var(--text);margin-bottom:1.75rem}
+.f-row{display:flex;gap:1rem}.f-row .f-group{flex:1}.f-group{margin-bottom:1.4rem}
+.f-group label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--text-dim);margin-bottom:.45rem}
+.f-group input[type="text"],.f-group input[type="email"],.f-group input[type="tel"]{width:100%;background:var(--card);border:1px solid var(--border);color:var(--text);padding:.9rem 1.1rem;border-radius:10px;font-size:.95rem;font-family:var(--font);transition:all .25s;outline:none}
+.f-group input::placeholder{color:var(--text-dim)}
+.f-group input:focus{border-color:var(--border-focus);box-shadow:0 0 0 3px rgba(99,91,255,.1)}
+.radio-group,.checkbox-group{display:flex;flex-wrap:wrap;gap:.75rem}
+.radio-group label,.checkbox-group label{display:flex;align-items:center;gap:.4rem;font-weight:500;font-size:.9rem;color:var(--text-muted);cursor:pointer;text-transform:none}
+.radio-group input,.checkbox-group input{width:1rem;height:1rem;accent-color:var(--accent)}
+.f-actions{display:flex;margin-top:2rem}.f-actions.right{justify-content:flex-end}.f-actions.between{justify-content:space-between}
+.f-submit{flex:1;margin-left:1rem}
+
+/* Entity selector */
+.entity-selector{display:flex;gap:1rem;margin-bottom:1.5rem}
+.entity-option{flex:1;padding:1.5rem;border-radius:14px;border:2px solid var(--border);background:var(--card);cursor:pointer;transition:all .3s var(--ease-out);text-align:center}
+.entity-option:hover{border-color:rgba(99,91,255,.2)}
+.entity-option.selected{border-color:var(--accent);background:var(--accent-soft)}
+.entity-option input{display:none}
+.entity-option .eo-icon{font-size:2rem;color:var(--accent);margin-bottom:.5rem;display:block}
+.entity-option .eo-name{font-size:1rem;font-weight:700;color:var(--text);display:block;margin-bottom:.25rem}
+.entity-option .eo-detail{font-size:.78rem;color:var(--text-dim);display:block}
+.entity-option.selected .eo-detail{color:var(--accent)}
+
+/* Attendees */
+.attendee-list{display:flex;flex-direction:column;gap:1rem;margin-bottom:1.5rem}
+.att-card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.5rem;position:relative}
+.att-card.primary{border-color:rgba(99,91,255,.15)}
+.att-card .att-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem}
+.att-badge{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);background:var(--accent-soft);padding:.25rem .7rem;border-radius:999px}
+.att-badge.secondary{color:var(--text-dim);background:rgba(255,255,255,.04)}
+.att-remove{background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:1.1rem;padding:.2rem;border-radius:6px;transition:all .2s;display:flex;align-items:center}
+.att-remove:hover{color:#ef4444;background:rgba(239,68,68,.1)}
+.att-card .f-row{margin-bottom:0}.att-card .f-group{margin-bottom:.75rem}.att-card .f-group:last-child{margin-bottom:0}
+.add-attendee-btn{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;padding:1rem;border-radius:14px;border:2px dashed rgba(255,255,255,.08);background:transparent;color:var(--text-dim);font-family:var(--font);font-size:.9rem;font-weight:600;cursor:pointer;transition:all .3s}
+.add-attendee-btn:hover{border-color:rgba(99,91,255,.2);color:var(--accent);background:var(--accent-soft)}
+.add-attendee-btn:disabled{opacity:.3;cursor:not-allowed}.add-attendee-btn:disabled:hover{border-color:rgba(255,255,255,.08);color:var(--text-dim);background:transparent}
+.ticket-info{display:flex;align-items:center;gap:.75rem;background:var(--accent-soft);border:1px solid rgba(99,91,255,.1);border-radius:10px;padding:.85rem 1.15rem;margin-bottom:1.5rem}
+.ticket-info .material-symbols-outlined{color:var(--accent);font-size:1.2rem}
+.ticket-info p{font-size:.85rem;color:var(--text-muted)}.ticket-info strong{color:var(--accent)}
+.approval-notice{display:flex;align-items:flex-start;gap:.6rem;margin-top:1rem;padding:.75rem 1rem;border-radius:10px;background:rgba(255,255,255,.02);border:1px solid var(--border)}
+.approval-notice .material-symbols-outlined{color:var(--text-dim);font-size:1rem;flex-shrink:0;margin-top:.1rem}
+.approval-notice p{font-size:.78rem;color:var(--text-dim);line-height:1.5}
+.success-msg{margin-top:2rem;padding:1.5rem;background:var(--green-soft);border:1px solid rgba(52,211,153,.15);border-radius:14px;color:var(--green);display:flex;flex-direction:column;align-items:center;gap:.6rem;font-weight:600;font-size:1rem;text-align:center}
+.success-msg .material-symbols-outlined{font-size:2.5rem}
+.success-msg .success-sub{font-size:.85rem;font-weight:500;color:var(--text-muted);max-width:400px}
+
+/* Footer */
+.footer{padding:3rem 0 2rem;border-top:1px solid var(--border);background:var(--surface)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem;margin-bottom:2rem}
+.footer-logo{height:28px;margin-bottom:1rem;opacity:.7}
+.footer-brand p{font-size:.85rem;color:var(--text-dim);max-width:280px}
+.footer-col h4{font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;color:var(--text-dim);margin-bottom:1rem;font-weight:700}
+.footer-col a{display:block;color:var(--text-muted);font-size:.9rem;margin-bottom:.6rem;font-weight:500;transition:color .25s}
+.footer-col a:hover{color:var(--accent)}
+.social-icons{display:flex;gap:1rem}.social-icons a{color:var(--text-dim);transition:all .25s}.social-icons a:hover{color:var(--accent);transform:translateY(-2px)}
+.footer-bottom{text-align:center;border-top:1px solid var(--border);padding-top:1.5rem;font-size:.78rem;color:var(--text-dim)}
+
+/* Mobile */
+@media(max-width:768px){
+.pillars-grid{grid-template-columns:1fr}
+.ws-grid{grid-template-columns:1fr}
+.entity-selector{flex-direction:column}.speaker-grid{grid-template-columns:1fr;text-align:center;gap:2rem}
+.speaker-photo{margin:0 auto;width:140px;height:140px}.speaker-quote{border-left:none;padding-left:0;border-top:2px solid var(--accent);padding-top:1rem;text-align:center}
+.f-row{flex-direction:column;gap:0}.footer-grid{grid-template-columns:1fr;gap:1.5rem;text-align:center}
+.footer-brand p{margin:0 auto}.social-icons{justify-content:center}
+.nav-cta span.full{display:none}.nav-cta span.short{display:inline}
+.scarcity-banner{flex-direction:column;gap:.5rem}.att-card .f-row{flex-direction:column;gap:0}
+}
+@media(min-width:769px){.nav-cta span.short{display:none}}
+    </style>
+</head>
+<body>
+<nav class="nav rv">
+    <a href="https://nuela.ai" target="_blank" rel="noopener"><img src="assets/nuela_logo.png" alt="Nuela" class="nav-logo"></a>
+    <div class="nav-right">
+        <div class="lang" id="langSwitcher">
+            <span class="material-symbols-outlined">language</span><span class="curr-lang">ES</span><span class="material-symbols-outlined chevron">expand_more</span>
+            <div class="lang-dd"><div class="lang-opt" data-value="es">Español</div><div class="lang-opt" data-value="en">English</div></div>
+        </div>
+        <button class="nav-cta" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">
+            <span class="full" data-i18n="nav_cta">Solicitar Invitación</span><span class="short" data-i18n="nav_cta_short">Inscripción</span>
+        </button>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-label rv d1"><span class="dot-live"></span><span data-i18n="hero_badge">Plazas limitadas — Solo 150 invitados</span></div>
+        <h1 class="rv d2" data-i18n="hero_title">The Evening<br>Keynote</h1>
+        <div class="hero-date rv d3" data-i18n="hero_date">7 de mayo 2026 · Madrid</div>
+        <p class="hero-sub rv d3" data-i18n="hero_sub">El lanzamiento nacional de la plataforma todo-en-uno que está redefiniendo la gestión escolar con IA nativa.</p>
+        <div class="rv d4"><button class="btn btn-lg" data-i18n="hero_cta" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Solicitar Invitación</button></div>
+        <div class="countdown rv d5" id="countdown">
+            <div class="cd-block"><div class="cd-num" id="cdDays">--</div><div class="cd-label" data-i18n="cd_days">Días</div></div><div class="cd-sep">:</div>
+            <div class="cd-block"><div class="cd-num" id="cdHours">--</div><div class="cd-label" data-i18n="cd_hours">Horas</div></div><div class="cd-sep">:</div>
+            <div class="cd-block"><div class="cd-num" id="cdMins">--</div><div class="cd-label" data-i18n="cd_mins">Min</div></div><div class="cd-sep">:</div>
+            <div class="cd-block"><div class="cd-num" id="cdSecs">--</div><div class="cd-label" data-i18n="cd_secs">Seg</div></div>
+        </div>
+    </div>
+</section>
+
+<section class="trust rv"><div class="container text-center"><p data-i18n="trust">La IA nativa en la que ya confían los grupos educativos líderes y los colegios más innovadores del país.</p></div></section>
+
+<section class="pillars">
+    <div class="container text-center"><span class="section-label rv" data-i18n="pillars_label">¿Por qué asistir?</span><h2 class="section-title rv d1" data-i18n="pillars_title">Una experiencia diseñada para directivos</h2></div>
+    <div class="container"><div class="pillars-grid">
+        <div class="pillar-card rv d1"><div class="pillar-icon"><span class="material-symbols-outlined">schedule</span></div><h3 data-i18n="p1_title">Tiempo para Educar</h3><p data-i18n="p1_desc">Descubre el ecosistema inteligente que automatiza la gestión escolar y devuelve la prioridad a tus docentes.</p><div class="pillar-tag"><span class="material-symbols-outlined">trending_down</span><span data-i18n="p1_tag">-45% Carga Admin</span></div></div>
+        <div class="pillar-card rv d2"><div class="pillar-icon"><span class="material-symbols-outlined">mic_external_on</span></div><h3 data-i18n="p2_title">Keynote de Primer Nivel</h3><p data-i18n="p2_desc">Una presentación con despliegue tecnológico diseñada para desafiar el status quo de la gestión en colegios.</p><div class="pillar-tag"><span class="material-symbols-outlined">star</span><span data-i18n="p2_tag">Formato Apple-Style</span></div></div>
+        <div class="pillar-card rv d3"><div class="pillar-icon"><span class="material-symbols-outlined">diversity_3</span></div><h3 data-i18n="p3_title">Networking C-Level</h3><p data-i18n="p3_desc">Alta gastronomía y espacios exclusivos para generar sinergias entre los directivos más innovadores.</p><div class="pillar-tag"><span class="material-symbols-outlined">groups</span><span data-i18n="p3_tag">150 Directivos</span></div></div>
+    </div></div>
+</section>
+
+<section class="ecosystem" id="platform">
+    <div class="container text-center">
+        <span class="section-label rv" data-i18n="eco_label">Primicia nacional</span>
+        <h2 class="section-title rv d1"><span data-i18n="eco_title_1">Presentamos la</span> <span class="accent">ALL-IN PLATFORM</span></h2>
+        <p class="section-desc rv d2" data-i18n="eco_subtitle">Un solo ecosistema para toda la gestión de tu colegio. Sin integraciones, sin duplicidades, sin excusas.</p>
+    </div>
+    <div class="container">
+        <div class="eco-hero-card rv d3 text-center">
+            <h3><span data-i18n="eco_hero_1">El único software que unifica</span> <span class="accent-glow" data-i18n="eco_hero_2">SIS + ERP + LMS</span></h3>
+            <p class="eco-hero-desc" data-i18n="eco_hero_desc">Centraliza el área Académica, RRHH, Finanzas y la Comunicación con familias en un solo ecosistema inteligente. Diseñado para todos los currículos.</p>
+            <div class="eco-curricula">
+                <div class="eco-cur-tag"><span class="material-symbols-outlined">school</span><span>IB</span></div>
+                <div class="eco-cur-tag"><span class="material-symbols-outlined">menu_book</span><span>LOMLOE</span></div>
+                <div class="eco-cur-tag"><span class="material-symbols-outlined">language</span><span data-i18n="cur_brit">BRITÁNICO</span></div>
+                <div class="eco-cur-tag"><span class="material-symbols-outlined">public</span><span data-i18n="cur_amer">AMERICANO</span></div>
+            </div>
+        </div>
+        <div class="tool-pills rv d3">
+                <div class="tool-pill"><span class="material-symbols-outlined">auto_stories</span><span data-i18n="tool_eval">Evaluaciones</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">account_balance</span><span data-i18n="tool_fin">Finanzas</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">badge</span><span data-i18n="tool_rrhh">Recursos Humanos</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">calendar_month</span><span data-i18n="tool_horarios">Horarios</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">swap_horiz</span><span data-i18n="tool_sust">Sustituciones</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">apartment</span><span data-i18n="tool_vida">Vida Escolar</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">hub</span><span data-i18n="tool_grupos">Plataforma de Grupos</span></div>
+            </div>
+            <div class="eco-teaser rv d4">
+                <p data-i18n="eco_teaser">Y algo que nadie ha visto aún.</p>
+                <span class="teaser-hint" data-i18n="eco_teaser_hint">Se desvelará en la keynote →</span>
+            </div>
+    </div>
+</section>
+
+<section class="agenda" id="agenda">
+    <div class="container text-center"><span class="section-label rv" data-i18n="agenda_label">7 de mayo</span><h2 class="section-title rv d1" data-i18n="agenda_title">Agenda Oficial</h2></div>
+    <div class="container"><div class="agenda-inner">
+        <div class="tl-item rv d1"><div class="tl-time">11:00</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_1">Recepción y Brunch de Bienvenida</div></div>
+        <div class="tl-item rv d1"><div class="tl-time">11:45</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_2">Apertura de Puertas</div></div>
+        <div class="tl-item rv d2"><div class="tl-time hl">12:00</div><div class="tl-dot hl"></div><div class="tl-content hl" data-i18n="ag_3">Keynote — El Futuro del ERP con Nuela</div></div>
+        <div class="tl-item rv d2"><div class="tl-time">13:30</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_4">Cóctel de Networking</div></div>
+        <div class="tl-item rv d3"><div class="tl-time">14:15</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_5">Almuerzo de Gala</div></div>
+        <div class="tl-item rv d4"><div class="tl-time">16:00</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_6">Workshops especializados por perfil</div></div>
+    </div>
+    <div class="ws-grid rv d4">
+        <div class="ws-card">
+            <h4 data-i18n="ws1_title">Académico & Operaciones</h4>
+            <div class="ws-audience" data-i18n="ws1_audience">Para jefes de estudio</div>
+            <div class="ws-topics" data-i18n="ws1_topics">Horarios · Sustituciones · Evaluaciones · Vida escolar (comedor, recogida, rutas…)</div>
+        </div>
+        <div class="ws-card">
+            <h4 data-i18n="ws2_title">Recursos Humanos</h4>
+            <div class="ws-audience" data-i18n="ws2_audience">Para responsables de RRHH</div>
+            <div class="ws-topics" data-i18n="ws2_topics">Gestión de personal, contratos, ausencias y documentación</div>
+        </div>
+        <div class="ws-card">
+            <h4 data-i18n="ws3_title">Finanzas & Normativa</h4>
+            <div class="ws-audience" data-i18n="ws3_audience">Para responsables financieros</div>
+            <div class="ws-topics" data-i18n="ws3_topics">Facturación, cobros, presupuestos, eficiencia y cumplimiento normativo</div>
+        </div>
+        <div class="ws-card">
+            <h4 data-i18n="ws4_title">Plataforma de Grupos</h4>
+            <div class="ws-audience" data-i18n="ws4_audience">Para directores generales multi-centro</div>
+            <div class="ws-topics" data-i18n="ws4_topics">Reporting consolidado, benchmarking y gobierno centralizado</div>
+        </div>
+    </div>
+    <div class="agenda-inner">
+        <div class="tl-item rv d5"><div class="tl-time">19:30</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_7">Cóctel y Cena de Despedida</div></div>
+    </div></div>
+</section>
+
+<section class="mia-section rv" id="mia">
+    <div class="container text-center"><span class="section-label" data-i18n="mia_label">IA nativa en acción</span><h2 class="section-title" data-i18n="mia_title">Así habla MIA con tu equipo</h2><p class="section-desc" data-i18n="mia_desc">Tu asistente de gestión escolar con IA. Detecta, resuelve y notifica — sin que tengas que levantar un dedo.</p></div>
+    <div class="container"><div class="mia-mockup">
+        <div class="mia-bar"><img src="https://www.nuela.ai/images/lia-logo.png" alt="MIA" class="mia-avatar"><div><div class="mia-name">MIA AI</div><div class="mia-status-row"><span class="mia-dot-live"></span><span class="mia-status-text">Online</span></div></div></div>
+        <div class="mia-body">
+            <div class="bubble b-ai bubble-rv bd1"><p data-i18n="mia_1">Hola 👋 He detectado un correo de baja de Marta Gómez (Matemáticas) para mañana.</p></div>
+            <div class="bubble b-ai bubble-rv bd2"><p data-i18n="mia_2">He revisado el cuadrante: Carlos Ruiz es la mejor opción. Tiene guardia a esa hora.</p></div>
+            <div class="bubble b-ai bubble-rv bd3"><p data-i18n="mia_3">¿Quieres que gestione la sustitución y les notifique a ambos ahora mismo?</p></div>
+            <div class="bubble b-user bubble-rv bd4"><p data-i18n="mia_4">Sí, adelante.</p></div>
+            <div class="bubble b-ai bubble-rv bd5"><p data-i18n="mia_5">Hecho ✅ Calendario actualizado y avisos enviados.</p></div>
+        </div>
+    </div></div>
+</section>
+
+<section class="speaker">
+    <div class="container text-center"><span class="section-label rv" data-i18n="spk_label">Anfitrión de la Keynote</span><h2 class="section-title rv d1" data-i18n="spk_title">Conoce al presentador</h2></div>
+    <div class="container"><div class="speaker-grid rv d2">
+        <img src="assets/david_giner.jpg" alt="David Giner" class="speaker-photo">
+        <div class="speaker-info"><h3>David Giner</h3><div class="speaker-role" data-i18n="spk_role">CEO & Fundador, Nuela.ai</div><p class="speaker-bio" data-i18n="spk_bio">Liderando la transición hacia una gestión escolar inteligente, presentará la visión detrás de la ALL-IN PLATFORM y cómo la IA nativa está redefiniendo la operativa de los colegios más prestigiosos.</p><blockquote class="speaker-quote" data-i18n="spk_quote">"No estamos creando software; estamos devolviendo el tiempo a quienes realmente educan."</blockquote></div>
+    </div></div>
+</section>
+
+<section class="register" id="register">
+    <div class="container text-center"><span class="section-label rv" data-i18n="reg_label">Acceso por invitación</span><h2 class="section-title rv d1" data-i18n="reg_title">Solicita tu Invitación</h2></div>
+    <div class="container">
+        <div class="scarcity-banner rv d2"><span class="material-symbols-outlined">local_fire_department</span><p data-i18n="scarcity">Aforo limitado a 150 personas. Todas las solicitudes pasan por aprobación del equipo de Nuela.</p></div>
+        <div class="reg-card rv d3">
+            <p class="reg-context" data-i18n="reg_context">Completa el formulario con los datos de tu institución y los asistentes. Recibirás la confirmación de tu invitación en las próximas 48h.</p>
+            <form id="mainForm">
+                <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+                <div class="step-labels"><span class="active" id="lbl1" data-i18n="step_1">Paso 1</span><span id="lbl2" data-i18n="step_2">Paso 2</span><span id="lbl3" data-i18n="step_3">Paso 3</span></div>
+
+                <div class="f-step active" id="step1">
+                    <h3 class="f-step-title" data-i18n="s1_title">Tus datos</h3>
+                    <div class="f-row"><div class="f-group"><label for="name" data-i18n="lbl_name">Nombre *</label><input type="text" id="name" name="Nombre" required placeholder="Carlos"></div><div class="f-group"><label for="surname" data-i18n="lbl_surname">Apellidos *</label><input type="text" id="surname" name="Apellidos" required placeholder="Silva"></div></div>
+                    <div class="f-row"><div class="f-group"><label for="email" data-i18n="lbl_email">Email Profesional *</label><input type="email" id="email" name="Email" required placeholder="carlos@colegio.edu"></div><div class="f-group"><label for="phone" data-i18n="lbl_phone">Teléfono *</label><input type="tel" id="phone" name="Telefono" required placeholder="+34 600 000 000"></div></div>
+                    <div class="f-group"><label for="role" data-i18n="lbl_role">Cargo *</label><input type="text" id="role" name="Cargo" required placeholder="Director General"></div>
+                    <div class="f-actions right"><button type="button" class="btn next-step" data-target="2" data-i18n="btn_next">Continuar →</button></div>
+                </div>
+
+                <div class="f-step" id="step2">
+                    <h3 class="f-step-title" data-i18n="s2_title">Tu institución</h3>
+                    <label class="f-group" style="margin-bottom:.6rem" data-i18n="lbl_entity_type">Tipo de institución *</label>
+                    <div class="entity-selector" id="entitySelector">
+                        <label class="entity-option" data-entity="colegio"><input type="radio" name="TipoEntidad" value="Colegio Independiente" required><span class="material-symbols-outlined eo-icon">school</span><span class="eo-name" data-i18n="ent_colegio">Colegio Independiente</span><span class="eo-detail" data-i18n="ent_colegio_detail">Hasta 3 invitaciones</span></label>
+                        <label class="entity-option" data-entity="grupo"><input type="radio" name="TipoEntidad" value="Grupo Educativo"><span class="material-symbols-outlined eo-icon">hub</span><span class="eo-name" data-i18n="ent_grupo">Grupo Educativo</span><span class="eo-detail" data-i18n="ent_grupo_detail">Hasta 5 invitaciones</span></label>
+                    </div>
+                    <div class="f-group"><label for="school" data-i18n="lbl_school">Nombre del Centro / Grupo *</label><input type="text" id="school" name="Centro" required placeholder="Colegio San Patricio"></div>
+                    <div class="f-group"><label data-i18n="lbl_interests">Áreas de interés principales *</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" name="Intereses" value="Finanzas"><span data-i18n="int_1">Finanzas</span></label>
+                            <label><input type="checkbox" name="Intereses" value="RRHH"><span data-i18n="int_2">RRHH</span></label>
+                            <label><input type="checkbox" name="Intereses" value="Marketing"><span data-i18n="int_3">Marketing</span></label>
+                            <label><input type="checkbox" name="Intereses" value="Académico"><span data-i18n="int_4">Académico</span></label>
+                            <label><input type="checkbox" name="Intereses" value="Dirección General"><span data-i18n="int_5">Dirección General</span></label>
+                            <label><input type="checkbox" name="Intereses" value="Administración"><span data-i18n="int_6">Administración</span></label>
+                        </div>
+                    </div>
+                    <div class="f-actions between"><button type="button" class="btn-outline prev-step" data-target="1" data-i18n="btn_prev">Atrás</button><button type="button" class="btn next-step" data-target="3" data-i18n="btn_next">Continuar →</button></div>
+                </div>
+
+                <div class="f-step" id="step3">
+                    <h3 class="f-step-title" data-i18n="s3_title">Asistentes</h3>
+                    <div class="ticket-info" id="ticketInfo"><span class="material-symbols-outlined">confirmation_number</span><p><span data-i18n="ticket_info_pre">Tu institución tiene derecho a</span> <strong id="ticketCount">3</strong> <span data-i18n="ticket_info_post">invitaciones. Tú ya estás incluido como asistente #1.</span></p></div>
+                    <div class="attendee-list" id="attendeeList">
+                        <div class="att-card primary" id="att0">
+                            <div class="att-header"><span class="att-badge" data-i18n="att_you">Tú — Asistente #1</span></div>
+                            <div class="f-row"><div class="f-group"><label data-i18n="lbl_name">Nombre</label><input type="text" id="att0_name" disabled></div><div class="f-group"><label data-i18n="lbl_surname">Apellidos</label><input type="text" id="att0_surname" disabled></div></div>
+                            <div class="f-row"><div class="f-group"><label data-i18n="lbl_email">Email</label><input type="email" id="att0_email" disabled></div><div class="f-group"><label data-i18n="lbl_role">Cargo</label><input type="text" id="att0_role" disabled></div></div>
+                        </div>
+                    </div>
+                    <button type="button" class="add-attendee-btn" id="addAttendeeBtn"><span class="material-symbols-outlined">person_add</span><span data-i18n="add_attendee">Añadir asistente</span></button>
+                    <div class="approval-notice"><span class="material-symbols-outlined">verified_user</span><p data-i18n="approval_notice">Todas las solicitudes son revisadas por el equipo de Nuela. Recibirás un email de confirmación (o lista de espera) en un máximo de 48 horas laborables.</p></div>
+                    <div class="f-actions between" style="border-top:1px solid var(--border);padding-top:1.5rem;margin-top:1.5rem"><button type="button" class="btn-outline prev-step" data-target="2" data-i18n="btn_prev">Atrás</button><button type="submit" class="btn f-submit" data-i18n="btn_submit">Enviar Solicitud</button></div>
+                </div>
+
+                <div id="formSuccess" class="success-msg hidden">
+                    <span class="material-symbols-outlined">check_circle</span>
+                    <span data-i18n="success_title">Solicitud recibida</span>
+                    <span class="success-sub" data-i18n="success_sub">Nuestro equipo revisará tu solicitud y recibirás confirmación por email en un máximo de 48h. ¡Gracias por tu interés!</span>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container"><div class="footer-grid">
+        <div class="footer-brand"><img src="assets/nuela_logo.png" alt="Nuela" class="footer-logo"><p data-i18n="ft_desc">Automatizando el futuro de la educación con IA nativa.</p></div>
+        <div class="footer-col"><h4 data-i18n="ft_h1">Evento</h4><a href="#platform" data-i18n="ft_platform">Platform</a><a href="#agenda" data-i18n="ft_agenda">Agenda</a><a href="#register" data-i18n="ft_reg">Inscripción</a><a href="https://nuela.ai" target="_blank">Sobre Nuela</a></div>
+        <div class="footer-col"><h4 data-i18n="ft_h2">Síguenos</h4><div class="social-icons">
+            <a href="https://www.linkedin.com/company/nuela-ai/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-1.337-.025-3.062-1.865-3.062-1.867 0-2.153 1.459-2.153 2.966v5.7h-3v-11h2.88v1.503h.04c.401-.758 1.381-1.558 2.855-1.558 3.055 0 3.585 2.011 3.585 4.625v6.424z"/></svg></a>
+            <a href="https://www.instagram.com/nuela.ai" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.059-1.645-.069-4.849 0-3.204.013-3.584.069-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        </div></div>
+    </div><div class="footer-bottom"><p data-i18n="ft_copy">&copy; 2026 Nuela Technology Partners. Todos los derechos reservados.</p></div></div>
+</footer>
+
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+const i18n={es:{nav_cta:"Solicitar Invitación",nav_cta_short:"Inscripción",hero_badge:"Plazas limitadas — Solo 150 invitados",hero_title:"The Evening<br>Keynote",hero_date:"7 de mayo 2026 · Madrid",hero_sub:"El lanzamiento nacional de la plataforma todo-en-uno que está redefiniendo la gestión escolar con IA nativa.",hero_cta:"Solicitar Invitación",cd_days:"Días",cd_hours:"Horas",cd_mins:"Min",cd_secs:"Seg",trust:"La IA nativa en la que ya confían los grupos educativos líderes y los colegios más innovadores del país.",pillars_label:"¿Por qué asistir?",pillars_title:"Una experiencia diseñada para directivos",p1_title:"Tiempo para Educar",p1_desc:"Descubre el ecosistema inteligente que automatiza la gestión escolar y devuelve la prioridad a tus docentes.",p1_tag:"-45% Carga Admin",p2_title:"Keynote de Primer Nivel",p2_desc:"Una presentación con despliegue tecnológico diseñada para desafiar el status quo de la gestión en colegios.",p2_tag:"Formato Apple-Style",p3_title:"Networking C-Level",p3_desc:"Alta gastronomía y espacios exclusivos para generar sinergias entre los directivos más innovadores.",p3_tag:"150 Directivos",eco_label:"Primicia nacional",eco_title_1:"Presentamos la",eco_subtitle:"Un solo ecosistema para toda la gestión de tu colegio. Sin integraciones, sin duplicidades, sin excusas.",eco_hero_1:"El único software que unifica",eco_hero_2:"SIS + ERP + LMS",eco_hero_desc:"Centraliza el área Académica, RRHH, Finanzas y la Comunicación con familias en un solo ecosistema inteligente. Diseñado para todos los currículos.",cur_brit:"BRITÁNICO",cur_amer:"AMERICANO",tool_eval:"Evaluaciones",tool_fin:"Finanzas",tool_rrhh:"Recursos Humanos",tool_horarios:"Horarios",tool_sust:"Sustituciones",tool_vida:"Vida Escolar",tool_grupos:"Plataforma de Grupos",eco_teaser:"Y algo que nadie ha visto aún.",eco_teaser_hint:"Se desvelará en la keynote →",agenda_label:"7 de mayo",agenda_title:"Agenda Oficial",ag_1:"Recepción y Brunch de Bienvenida",ag_2:"Apertura de Puertas",ag_3:"Keynote — El Futuro del ERP con Nuela",ag_4:"Cóctel de Networking",ag_5:"Almuerzo de Gala",ag_6:"Workshops especializados por perfil",ag_7:"Cóctel y Cena de Despedida",ws1_title:"Académico & Operaciones",ws1_audience:"Para jefes de estudio",ws1_topics:"Horarios · Sustituciones · Evaluaciones · Vida escolar (comedor, recogida, rutas…)",ws2_title:"Recursos Humanos",ws2_audience:"Para responsables de RRHH",ws2_topics:"Gestión de personal, contratos, ausencias y documentación",ws3_title:"Finanzas & Normativa",ws3_audience:"Para responsables financieros",ws3_topics:"Facturación, cobros, presupuestos, eficiencia y cumplimiento normativo",ws4_title:"Plataforma de Grupos",ws4_audience:"Para directores generales multi-centro",ws4_topics:"Reporting consolidado, benchmarking y gobierno centralizado",mia_label:"IA nativa en acción",mia_title:"Así habla MIA con tu equipo",mia_desc:"Tu asistente de gestión escolar con IA. Detecta, resuelve y notifica — sin que tengas que levantar un dedo.",mia_1:"Hola 👋 He detectado un correo de baja de Marta Gómez (Matemáticas) para mañana.",mia_2:"He revisado el cuadrante: Carlos Ruiz es la mejor opción. Tiene guardia a esa hora.",mia_3:"¿Quieres que gestione la sustitución y les notifique a ambos ahora mismo?",mia_4:"Sí, adelante.",mia_5:"Hecho ✅ Calendario actualizado y avisos enviados.",spk_label:"Anfitrión de la Keynote",spk_title:"Conoce al presentador",spk_role:"CEO & Fundador, Nuela.ai",spk_bio:"Liderando la transición hacia una gestión escolar inteligente, presentará la visión detrás de la ALL-IN PLATFORM y cómo la IA nativa está redefiniendo la operativa de los colegios más prestigiosos.",spk_quote:"\"No estamos creando software; estamos devolviendo el tiempo a quienes realmente educan.\"",reg_label:"Acceso por invitación",reg_title:"Solicita tu Invitación",scarcity:"Aforo limitado a 150 personas. Todas las solicitudes pasan por aprobación del equipo de Nuela.",reg_context:"Completa el formulario con los datos de tu institución y los asistentes. Recibirás la confirmación de tu invitación en las próximas 48h.",step_1:"Paso 1",step_2:"Paso 2",step_3:"Paso 3",s1_title:"Tus datos",s2_title:"Tu institución",s3_title:"Asistentes",lbl_name:"Nombre *",lbl_surname:"Apellidos *",lbl_email:"Email Profesional *",lbl_phone:"Teléfono *",lbl_role:"Cargo *",lbl_entity_type:"Tipo de institución *",ent_colegio:"Colegio Independiente",ent_colegio_detail:"Hasta 3 invitaciones",ent_grupo:"Grupo Educativo",ent_grupo_detail:"Hasta 5 invitaciones",lbl_school:"Nombre del Centro / Grupo *",lbl_interests:"Áreas de interés principales *",int_1:"Finanzas",int_2:"RRHH",int_3:"Marketing",int_4:"Académico",int_5:"Dirección General",int_6:"Administración",btn_next:"Continuar →",btn_prev:"Atrás",btn_submit:"Enviar Solicitud",ticket_info_pre:"Tu institución tiene derecho a",ticket_info_post:"invitaciones. Tú ya estás incluido como asistente #1.",att_you:"Tú — Asistente #1",add_attendee:"Añadir asistente",approval_notice:"Todas las solicitudes son revisadas por el equipo de Nuela. Recibirás un email de confirmación (o lista de espera) en un máximo de 48 horas laborables.",success_title:"Solicitud recibida",success_sub:"Nuestro equipo revisará tu solicitud y recibirás confirmación por email en un máximo de 48h. ¡Gracias por tu interés!",ft_desc:"Automatizando el futuro de la educación con IA nativa.",ft_h1:"Evento",ft_h2:"Síguenos",ft_platform:"Platform",ft_agenda:"Agenda",ft_reg:"Inscripción",ft_copy:"&copy; 2026 Nuela Technology Partners. Todos los derechos reservados.",val_interest:"Por favor, selecciona al menos un área de interés.",val_entity:"Selecciona un tipo de institución.",att_label:"Asistente"},
+en:{nav_cta:"Request Invitation",nav_cta_short:"Register",hero_badge:"Limited seats — Only 150 guests",hero_title:"The Evening<br>Keynote",hero_date:"May 7, 2026 · Madrid",hero_sub:"The national launch of the all-in-one platform redefining school management with native AI.",hero_cta:"Request Invitation",cd_days:"Days",cd_hours:"Hours",cd_mins:"Min",cd_secs:"Sec",trust:"The native AI trusted by leading educational groups and the most innovative schools in the country.",pillars_label:"Why attend?",pillars_title:"An experience designed for executives",p1_title:"Time to Educate",p1_desc:"Discover the intelligent ecosystem that automates school management and gives priority back to your teachers.",p1_tag:"-45% Admin Load",p2_title:"World-Class Keynote",p2_desc:"A visionary presentation with technology deployment designed to challenge the status quo in schools.",p2_tag:"Apple-Style Format",p3_title:"C-Level Networking",p3_desc:"Gourmet dining and exclusive spaces to create synergies among the most innovative school leaders.",p3_tag:"150 Directors",eco_label:"National premiere",eco_title_1:"Introducing the",eco_subtitle:"One ecosystem for your entire school. No integrations, no duplicates, no excuses.",eco_hero_1:"The only software that unifies",eco_hero_2:"SIS + ERP + LMS",eco_hero_desc:"Centralizes Academic, HR, Finance, and Family Communication in one intelligent ecosystem. Designed for all curricula.",cur_brit:"BRITISH",cur_amer:"AMERICAN",tool_eval:"Assessments",tool_fin:"Finance",tool_rrhh:"Human Resources",tool_horarios:"Scheduling",tool_sust:"Substitutions",tool_vida:"School Life",tool_grupos:"Groups Platform",eco_teaser:"And something nobody has seen yet.",eco_teaser_hint:"To be revealed at the keynote →",agenda_label:"May 7",agenda_title:"Official Agenda",ag_1:"Reception & Welcome Brunch",ag_2:"Doors Open",ag_3:"Keynote — The Future of ERP with Nuela",ag_4:"Networking Cocktail",ag_5:"Gala Lunch",ag_6:"Specialized workshops by role",ag_7:"Farewell Cocktail & Dinner",ws1_title:"Academic & Operations",ws1_audience:"For heads of studies",ws1_topics:"Scheduling · Substitutions · Assessments · School life (canteen, pickup, routes…)",ws2_title:"Human Resources",ws2_audience:"For HR managers",ws2_topics:"Staff management, contracts, absences and documentation",ws3_title:"Finance & Compliance",ws3_audience:"For finance managers",ws3_topics:"Billing, collections, budgets, efficiency and regulatory compliance",ws4_title:"Groups Platform",ws4_audience:"For multi-campus directors",ws4_topics:"Consolidated reporting, benchmarking and centralized governance",mia_label:"Native AI in action",mia_title:"This is how MIA works with your team",mia_desc:"Your AI school management assistant. Detects, resolves, and notifies — without you lifting a finger.",mia_1:"Hi 👋 I've detected a leave request from Marta Gómez (Math) for tomorrow.",mia_2:"I've checked the schedule: Carlos Ruiz is the best option. He has a duty period at that time.",mia_3:"Want me to manage the substitution and notify them both right now?",mia_4:"Yes, go ahead.",mia_5:"Done ✅ Calendar updated and notifications sent.",spk_label:"Keynote Host",spk_title:"Meet the presenter",spk_role:"CEO & Founder, Nuela.ai",spk_bio:"Leading the transition to intelligent school management, he will present the vision behind the ALL-IN PLATFORM and how native AI is redefining operations at the most prestigious schools.",spk_quote:"\"We are not creating software; we are giving time back to those who truly educate.\"",reg_label:"By invitation only",reg_title:"Request Your Invitation",scarcity:"Limited to 150 attendees. All requests are reviewed and approved by the Nuela team.",reg_context:"Fill in the form with your institution details and attendees. You'll receive your invitation confirmation within 48h.",step_1:"Step 1",step_2:"Step 2",step_3:"Step 3",s1_title:"Your details",s2_title:"Your institution",s3_title:"Attendees",lbl_name:"First Name *",lbl_surname:"Last Name *",lbl_email:"Professional Email *",lbl_phone:"Phone *",lbl_role:"Role *",lbl_entity_type:"Institution type *",ent_colegio:"Independent School",ent_colegio_detail:"Up to 3 invitations",ent_grupo:"Educational Group",ent_grupo_detail:"Up to 5 invitations",lbl_school:"School / Group Name *",lbl_interests:"Primary areas of interest *",int_1:"Finance",int_2:"HR",int_3:"Marketing",int_4:"Academic",int_5:"General Management",int_6:"Administration",btn_next:"Continue →",btn_prev:"Back",btn_submit:"Send Request",ticket_info_pre:"Your institution is entitled to",ticket_info_post:"invitations. You're already included as attendee #1.",att_you:"You — Attendee #1",add_attendee:"Add attendee",approval_notice:"All requests are reviewed by the Nuela team. You'll receive a confirmation (or waitlist) email within 48 business hours.",success_title:"Request received",success_sub:"Our team will review your request and you'll receive confirmation via email within 48h. Thank you for your interest!",ft_desc:"Automating the future of education with native AI.",ft_h1:"Event",ft_h2:"Follow Us",ft_platform:"Platform",ft_agenda:"Agenda",ft_reg:"Registration",ft_copy:"&copy; 2026 Nuela Technology Partners. All rights reserved.",val_interest:"Please select at least one area of interest.",val_entity:"Please select an institution type.",att_label:"Attendee"}};
+
+let lang='es';
+const setLang=(l)=>{lang=l;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(i18n[l][k])el.innerHTML=i18n[l][k]});document.querySelector('.curr-lang').textContent=l.toUpperCase();document.documentElement.lang=l};
+setLang(lang);
+const sw=document.getElementById('langSwitcher');
+if(sw){sw.addEventListener('click',e=>{e.stopPropagation();sw.classList.toggle('open')});sw.querySelectorAll('.lang-opt').forEach(o=>{o.addEventListener('click',e=>{setLang(e.target.dataset.value);sw.classList.remove('open')})});document.addEventListener('click',()=>sw.classList.remove('open'))}
+
+// Reveal
+const rvEls=document.querySelectorAll('.rv');
+const rvObs=new IntersectionObserver((entries,obs)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}})},{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+rvEls.forEach(el=>rvObs.observe(el));
+setTimeout(()=>{rvEls.forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add('on')})},80);
+
+// Countdown
+const eventDate=new Date('2026-05-07T11:00:00+02:00');
+const pad=n=>String(n).padStart(2,'0');
+const updateCD=()=>{const diff=eventDate-new Date();if(diff<=0){document.getElementById('countdown').innerHTML='<p style="color:var(--accent);font-weight:700">El evento es hoy</p>';return}document.getElementById('cdDays').textContent=Math.floor(diff/864e5);document.getElementById('cdHours').textContent=pad(Math.floor(diff%864e5/36e5));document.getElementById('cdMins').textContent=pad(Math.floor(diff%36e5/6e4));document.getElementById('cdSecs').textContent=pad(Math.floor(diff%6e4/1e3))};
+updateCD();setInterval(updateCD,1000);
+
+// MIA bubbles
+const miaSec=document.querySelector('.mia-section');
+if(miaSec){new IntersectionObserver((entries,obs)=>{entries.forEach(e=>{if(e.isIntersecting){miaSec.classList.add('anim');obs.unobserve(e.target)}})},{threshold:.25}).observe(miaSec)}
+
+// Entity selector
+const entityOpts=document.querySelectorAll('.entity-option');
+let selectedEntity=null,maxTickets=3;
+entityOpts.forEach(opt=>{opt.addEventListener('click',()=>{entityOpts.forEach(o=>o.classList.remove('selected'));opt.classList.add('selected');opt.querySelector('input').checked=true;selectedEntity=opt.dataset.entity;maxTickets=selectedEntity==='grupo'?5:3})});
+
+// Multi-step
+const form=document.getElementById('mainForm');
+const steps=document.querySelectorAll('.f-step');
+const pFill=document.getElementById('progressFill');
+const lbls=[document.getElementById('lbl1'),document.getElementById('lbl2'),document.getElementById('lbl3')];
+
+const validate=(step)=>{let ok=true;step.querySelectorAll('input[required]').forEach(inp=>{if(!inp.checkValidity()){inp.reportValidity();ok=false}});
+if(ok&&step.id==='step2'){if(!selectedEntity){alert(i18n[lang].val_entity);ok=false}else if(step.querySelectorAll('input[name="Intereses"]:checked').length===0){alert(i18n[lang].val_interest);ok=false}}return ok};
+
+const goTo=(n)=>{steps.forEach(s=>s.classList.remove('active'));if(steps[n-1])steps[n-1].classList.add('active');if(pFill)pFill.style.width=`${(n/3)*100}%`;
+lbls.forEach((l,i)=>{if(l){i<n?l.classList.add('active'):l.classList.remove('active')}});
+if(n===3){document.getElementById('att0_name').value=document.getElementById('name').value;document.getElementById('att0_surname').value=document.getElementById('surname').value;document.getElementById('att0_email').value=document.getElementById('email').value;document.getElementById('att0_role').value=document.getElementById('role').value;document.getElementById('ticketCount').textContent=maxTickets;updateAddBtn()}};
+
+document.querySelectorAll('.next-step').forEach(b=>{b.addEventListener('click',e=>{const cur=e.target.closest('.f-step');if(validate(cur))goTo(parseInt(e.target.dataset.target))})});
+document.querySelectorAll('.prev-step').forEach(b=>{b.addEventListener('click',e=>goTo(parseInt(e.target.dataset.target)))});
+
+// Dynamic attendees
+let attendeeCount=0;
+const attendeeList=document.getElementById('attendeeList');
+const addBtn=document.getElementById('addAttendeeBtn');
+const updateAddBtn=()=>{addBtn.disabled=attendeeCount>=maxTickets-1};
+
+window._removeAtt=(id)=>{const card=document.getElementById(id);if(card){card.remove();attendeeCount--;updateAddBtn()}};
+
+addBtn.addEventListener('click',()=>{if(attendeeCount>=maxTickets-1)return;attendeeCount++;const idx=Date.now();const num=attendeeCount+1;
+const card=document.createElement('div');card.className='att-card';card.id='att_'+idx;
+card.innerHTML=`<div class="att-header"><span class="att-badge secondary">${i18n[lang].att_label} #${num}</span><button type="button" class="att-remove" onclick="window._removeAtt('att_${idx}')"><span class="material-symbols-outlined">close</span></button></div><div class="f-row"><div class="f-group"><label>${i18n[lang].lbl_name}</label><input type="text" name="att_${idx}_name" required placeholder="Nombre"></div><div class="f-group"><label>${i18n[lang].lbl_surname}</label><input type="text" name="att_${idx}_surname" required placeholder="Apellidos"></div></div><div class="f-row"><div class="f-group"><label>${i18n[lang].lbl_email}</label><input type="email" name="att_${idx}_email" required placeholder="email@colegio.edu"></div><div class="f-group"><label>${i18n[lang].lbl_role}</label><input type="text" name="att_${idx}_role" required placeholder="Cargo"></div></div>`;
+attendeeList.appendChild(card);updateAddBtn();card.querySelector('input').focus()});
+
+// Submit
+if(form){form.addEventListener('submit',e=>{e.preventDefault();
+const btn=form.querySelector('.f-submit');if(btn){btn.textContent='...';btn.style.opacity='.6';btn.disabled=true}
+const SCRIPT_URL='https://script.google.com/macros/s/AKfycbyLVnsRGeQ7M2yfCZVYdFbXHuRJrq3q5lA5FKnsVzVQeQmLKpHx_cia8z4IUnGtEeX_ZA/exec';
+const d=Object.fromEntries(new FormData(form).entries());const payload=new FormData();
+const intereses=Array.from(document.querySelectorAll('input[name="Intereses"]:checked')).map(e=>e.value).join(', ');
+payload.append('Fecha',new Date().toLocaleString('es-ES'));payload.append('Nombre',d.Nombre||'-');payload.append('Apellidos',d.Apellidos||'-');
+payload.append('Email',d.Email||'-');payload.append('Telefono',d.Telefono||'-');payload.append('Cargo',d.Cargo||'-');
+payload.append('TipoEntidad',d.TipoEntidad||'-');payload.append('Centro',d.Centro||'-');payload.append('Intereses',intereses||'-');payload.append('MaxInvitaciones',maxTickets);
+const attCards=attendeeList.querySelectorAll('.att-card:not(.primary)');payload.append('NumAsistentesExtra',attCards.length);
+attCards.forEach((card,i)=>{const inputs=card.querySelectorAll('input');payload.append('Asistente'+(i+2)+'_Nombre',inputs[0]?.value||'-');payload.append('Asistente'+(i+2)+'_Apellidos',inputs[1]?.value||'-');payload.append('Asistente'+(i+2)+'_Email',inputs[2]?.value||'-');payload.append('Asistente'+(i+2)+'_Cargo',inputs[3]?.value||'-')});
+fetch(SCRIPT_URL,{method:'POST',body:payload}).then(()=>{form.querySelectorAll('.progress-track,.step-labels,.f-step').forEach(el=>el.style.display='none');const suc=document.getElementById('formSuccess');if(suc){suc.classList.remove('hidden');setTimeout(()=>suc.style.opacity='1',10)}}).catch(()=>{if(btn){btn.textContent='Error — Reintentar';btn.disabled=false;btn.style.opacity='1'}})})}
+});
+</script>
+</body>
+</html>
