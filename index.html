@@ -558,7 +558,7 @@ fetch(SCRIPT_URL,{method:'POST',body:payload}).then(()=>{form.querySelectorAll('
 
 // Async seats counter
 const SEATS_TOTAL=400;
-const COUNTER_URL='https://script.google.com/macros/s/AKfycbyLVnsRGeQ7M2yfCZVYdFbXHuRJrq3q5lA5FKnsVzVQeQmLKpHx_cia8z4IUnGtEeX_ZA/exec';
+const COUNTER_URL='https://script.google.com/macros/s/AKfycbyXvCFcIn_K_7-aHTNQTbNiOM-iUOKjmg0vQIf1gG89_jdsEFWsdHRcK2DrEYEUDiLmAw/exec';
 fetch(COUNTER_URL).then(r=>r.json()).then(data=>{const used=data.count||0;const remaining=Math.max(0,SEATS_TOTAL-used);const numEl=document.getElementById('seatsNum');const lblEl=document.getElementById('seatsLabel');if(numEl){numEl.style.opacity='0';setTimeout(()=>{numEl.textContent=lang==='es'?'Solo '+remaining+' entradas disponibles':'Only '+remaining+' seats available';numEl.style.opacity='1'},200)}if(lblEl){lblEl.textContent=lang==='es'?'de '+SEATS_TOTAL+' plazas totales':'of '+SEATS_TOTAL+' total seats'}}).catch(()=>{});
 });
 </script>
