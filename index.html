@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Evening Keynote — Nuela | 7 Mayo 2026, Madrid</title>
-    <meta name="description" content="150 líderes educativos. Un escenario icónico en Madrid. El lanzamiento nacional de la plataforma que unifica la gestión escolar con IA nativa. Solicita tu invitación.">
-    <meta property="og:title" content="The Evening Keynote — Nuela | 7 Mayo 2026">
-    <meta property="og:description" content="150 líderes educativos. Un escenario icónico en Madrid. El lanzamiento de la plataforma todo-en-uno con IA nativa.">
+    <title>El futuro del ERP Educativo — Nuela | 7 Mayo 2026, Madrid</title>
+    <meta name="description" content="400 líderes educativos. Un escenario icónico en Madrid. El lanzamiento internacional de la plataforma todo-en-uno que unifica la gestión educativa con IA nativa. Solicita tu invitación.">
+    <meta property="og:title" content="El futuro del ERP Educativo — Nuela | 7 Mayo 2026">
+    <meta property="og:description" content="400 líderes educativos. Un escenario icónico en Madrid. El lanzamiento de la plataforma todo-en-uno con IA nativa.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="assets/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -62,10 +62,11 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 .hero h1{font-size:clamp(3.2rem,7.5vw,6rem);line-height:1.02;margin-bottom:.3rem;letter-spacing:-.04em}
 .hero-date{display:block;font-size:clamp(1.1rem,2.5vw,1.5rem);font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--text-muted);margin-top:1.2rem;margin-bottom:2rem}
 .hero-sub{font-size:clamp(1rem,2vw,1.3rem);color:var(--text-muted);max-width:550px;margin:0 auto 3rem;line-height:1.6;font-weight:400}
-.countdown{display:flex;justify-content:center;gap:clamp(1rem,3vw,2rem);margin-top:3.5rem}
-.cd-block{text-align:center;min-width:64px}.cd-num{font-size:clamp(2rem,4vw,3rem);font-weight:900;color:var(--text);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.cd-label{font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--text-dim);margin-top:.45rem}
-.cd-sep{font-size:clamp(1.5rem,3vw,2.2rem);color:var(--text-dim);font-weight:300;align-self:flex-start;padding-top:.2rem}
+
+/* Seats counter */
+.seats-counter{text-align:center;margin-top:3rem}
+.seats-num{font-size:clamp(1.2rem,3vw,1.8rem);font-weight:800;color:var(--accent);letter-spacing:-.02em;transition:opacity .4s}
+.seats-label{font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.15em;color:var(--text-dim);margin-top:.4rem}
 
 /* Trust */
 .trust{padding:2.5rem 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--surface)}
@@ -73,7 +74,7 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 
 /* Pillars */
 .pillars{padding:7rem 0}
-.pillars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+.pillars-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:3.5rem}
 .pillar-card{background:var(--surface-alt);border:1px solid var(--border);border-radius:20px;padding:2.5rem 2rem;transition:all .4s var(--ease-out);position:relative;overflow:hidden}
 .pillar-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:0;transition:opacity .4s}
 .pillar-card:hover{border-color:rgba(99,91,255,.15);transform:translateY(-4px)}.pillar-card:hover::before{opacity:1}
@@ -100,9 +101,16 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 .tool-pill{display:inline-flex;align-items:center;gap:.5rem;background:var(--surface-alt);border:1px solid var(--border);border-radius:999px;padding:.6rem 1.3rem;font-size:.92rem;font-weight:600;color:var(--text);transition:all .3s var(--ease-out)}
 .tool-pill:hover{border-color:rgba(99,91,255,.2);transform:translateY(-2px)}
 .tool-pill .material-symbols-outlined{font-size:1.1rem;color:var(--accent)}
+.sync-detail{text-align:center;font-size:.85rem;color:var(--text-dim);margin-top:1.5rem;max-width:600px;margin-left:auto;margin-right:auto}
 .eco-teaser{max-width:600px;margin:3rem auto 0;text-align:center;padding:2rem;border-radius:16px;background:linear-gradient(135deg,rgba(99,91,255,.06),rgba(99,91,255,.02));border:1px solid rgba(99,91,255,.1)}
 .eco-teaser p{font-size:1.1rem;color:var(--text);font-weight:600;line-height:1.5}
 .eco-teaser .teaser-hint{display:block;margin-top:.75rem;font-size:.9rem;font-weight:500;color:var(--accent)}
+
+/* Authority */
+.authority{padding:5rem 0}
+.authority-card{background:var(--surface-alt);border:1px solid var(--border);border-radius:24px;padding:clamp(2rem,5vw,3.5rem);position:relative;overflow:hidden}
+.authority-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.auth-badge{display:inline-block;padding:.4rem 1rem;border-radius:999px;font-size:.8rem;font-weight:700;color:var(--accent);background:var(--accent-soft);border:1px solid rgba(99,91,255,.1)}
 
 /* Workshop tracks */
 .ws-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.5rem;margin-bottom:2rem}
@@ -121,7 +129,7 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 .tl-dot.hl{background:var(--accent);border-color:var(--accent);box-shadow:0 0 12px var(--accent-glow)}
 .tl-content{font-size:1.1rem;font-weight:500;color:var(--text-muted)}.tl-content.hl{color:var(--text);font-weight:800;font-size:1.25rem}
 
-/* MIA */
+/* IA Section */
 .mia-section{padding:8rem 0;background:var(--surface)}
 .mia-mockup{max-width:720px;margin:3.5rem auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:0 40px 80px -20px rgba(0,0,0,.5)}
 .mia-bar{background:var(--card);padding:1rem 1.5rem;display:flex;align-items:center;gap:.75rem;border-bottom:1px solid var(--border)}
@@ -143,12 +151,19 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 .speaker-bio{font-size:1rem;line-height:1.7;color:var(--text-muted);margin-bottom:1.5rem}
 .speaker-quote{font-size:1.1rem;font-style:italic;color:var(--text);padding-left:1.25rem;border-left:3px solid var(--accent);line-height:1.5}
 
+/* Media */
+.media-section{padding:5rem 0;background:var(--surface)}
+.media-logos{display:flex;justify-content:center;align-items:center;gap:clamp(2rem,5vw,4rem);margin-top:3rem;flex-wrap:wrap}
+.media-logo{height:40px;opacity:.7;transition:opacity .3s;object-fit:contain}
+.media-logo:hover{opacity:1}
+
 /* Register */
 .register{padding:8rem 0 5rem;position:relative}
 .register::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(99,91,255,.05),transparent);pointer-events:none}
 .scarcity-banner{max-width:720px;margin:0 auto 2rem;display:flex;align-items:center;justify-content:center;gap:1rem;background:var(--amber-soft);border:1px solid rgba(245,158,11,.15);border-radius:14px;padding:1rem 1.5rem;text-align:center}
 .scarcity-banner .material-symbols-outlined{color:var(--amber);font-size:1.3rem;flex-shrink:0}
 .scarcity-banner p{font-size:.9rem;font-weight:600;color:var(--amber)}
+.roi-hook{font-size:1.1rem;font-weight:600;color:var(--text);line-height:1.5;margin-bottom:1.5rem}
 .reg-card{max-width:720px;margin:0 auto;background:var(--surface-alt);border:1px solid var(--border);border-radius:24px;padding:clamp(2rem,5vw,4rem);position:relative;z-index:2}
 .reg-context{color:var(--text-muted);font-size:1rem;margin-bottom:2.5rem}
 .progress-track{width:100%;height:3px;background:rgba(255,255,255,.04);border-radius:999px;margin-bottom:.75rem;overflow:hidden}
@@ -244,16 +259,14 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 
 <section class="hero">
     <div class="hero-inner">
-        <div class="hero-label rv d1"><span class="dot-live"></span><span data-i18n="hero_badge">Plazas limitadas — Solo 150 invitados</span></div>
-        <h1 class="rv d2" data-i18n="hero_title">The Evening<br>Keynote</h1>
+        <div class="hero-label rv d1"><span class="dot-live"></span><span data-i18n="hero_badge">Plazas limitadas — Solo por invitación</span></div>
+        <h1 class="rv d2" data-i18n="hero_title">El futuro del<br>ERP Educativo</h1>
         <div class="hero-date rv d3" data-i18n="hero_date">7 de mayo 2026 · Madrid</div>
-        <p class="hero-sub rv d3" data-i18n="hero_sub">El lanzamiento nacional de la plataforma todo-en-uno que está redefiniendo la gestión escolar con IA nativa.</p>
+        <p class="hero-sub rv d3" data-i18n="hero_sub">El lanzamiento internacional de la plataforma todo-en-uno que está redefiniendo la gestión educativa con IA nativa.</p>
         <div class="rv d4"><button class="btn btn-lg" data-i18n="hero_cta" onclick="document.getElementById('register').scrollIntoView({behavior:'smooth'})">Solicitar Invitación</button></div>
-        <div class="countdown rv d5" id="countdown">
-            <div class="cd-block"><div class="cd-num" id="cdDays">--</div><div class="cd-label" data-i18n="cd_days">Días</div></div><div class="cd-sep">:</div>
-            <div class="cd-block"><div class="cd-num" id="cdHours">--</div><div class="cd-label" data-i18n="cd_hours">Horas</div></div><div class="cd-sep">:</div>
-            <div class="cd-block"><div class="cd-num" id="cdMins">--</div><div class="cd-label" data-i18n="cd_mins">Min</div></div><div class="cd-sep">:</div>
-            <div class="cd-block"><div class="cd-num" id="cdSecs">--</div><div class="cd-label" data-i18n="cd_secs">Seg</div></div>
+        <div class="seats-counter rv d5" id="seatsCounter">
+            <div class="seats-num" id="seatsNum" data-i18n="seats_loading">Quedan pocas plazas</div>
+            <div class="seats-label" id="seatsLabel"></div>
         </div>
     </div>
 </section>
@@ -265,7 +278,8 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
     <div class="container"><div class="pillars-grid">
         <div class="pillar-card rv d1"><div class="pillar-icon"><span class="material-symbols-outlined">schedule</span></div><h3 data-i18n="p1_title">Tiempo para Educar</h3><p data-i18n="p1_desc">Descubre el ecosistema inteligente que automatiza la gestión escolar y devuelve la prioridad a tus docentes.</p><div class="pillar-tag"><span class="material-symbols-outlined">trending_down</span><span data-i18n="p1_tag">-45% Carga Admin</span></div></div>
         <div class="pillar-card rv d2"><div class="pillar-icon"><span class="material-symbols-outlined">mic_external_on</span></div><h3 data-i18n="p2_title">Keynote de Primer Nivel</h3><p data-i18n="p2_desc">Una presentación con despliegue tecnológico diseñada para desafiar el status quo de la gestión en colegios.</p><div class="pillar-tag"><span class="material-symbols-outlined">star</span><span data-i18n="p2_tag">Formato Apple-Style</span></div></div>
-        <div class="pillar-card rv d3"><div class="pillar-icon"><span class="material-symbols-outlined">diversity_3</span></div><h3 data-i18n="p3_title">Networking C-Level</h3><p data-i18n="p3_desc">Alta gastronomía y espacios exclusivos para generar sinergias entre los directivos más innovadores.</p><div class="pillar-tag"><span class="material-symbols-outlined">groups</span><span data-i18n="p3_tag">150 Directivos</span></div></div>
+        <div class="pillar-card rv d3"><div class="pillar-icon"><span class="material-symbols-outlined">diversity_3</span></div><h3 data-i18n="p3_title">Networking C-Level</h3><p data-i18n="p3_desc">Alta gastronomía y espacios exclusivos para generar sinergias entre los directivos más innovadores.</p><div class="pillar-tag"><span class="material-symbols-outlined">groups</span><span data-i18n="p3_tag">Networking Exclusivo</span></div></div>
+        <div class="pillar-card rv d4"><div class="pillar-icon"><span class="material-symbols-outlined">wine_bar</span></div><h3 data-i18n="p4_title">Cóctel & Entorno de Vanguardia</h3><p data-i18n="p4_desc">Cierra la jornada con coctelería de autor en un espacio singular, equipado con el mayor despliegue tecnológico e inmersivo de la ciudad.</p><div class="pillar-tag"><span class="material-symbols-outlined">auto_awesome</span><span data-i18n="p4_tag">Experiencia Inmersiva</span></div></div>
     </div></div>
 </section>
 
@@ -273,7 +287,7 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
     <div class="container text-center">
         <span class="section-label rv" data-i18n="eco_label">Primicia nacional</span>
         <h2 class="section-title rv d1"><span data-i18n="eco_title_1">Presentamos la</span> <span class="accent">ALL-IN PLATFORM</span></h2>
-        <p class="section-desc rv d2" data-i18n="eco_subtitle">Un solo ecosistema para toda la gestión de tu colegio. Sin integraciones, sin duplicidades, sin excusas.</p>
+        <p class="section-desc rv d2" data-i18n="eco_subtitle">Un solo ecosistema para toda la gestión de tu colegio. Sin integraciones complejas, sin duplicidades de datos, sin silos de información.</p>
     </div>
     <div class="container">
         <div class="eco-hero-card rv d3 text-center">
@@ -294,7 +308,10 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
                 <div class="tool-pill"><span class="material-symbols-outlined">swap_horiz</span><span data-i18n="tool_sust">Sustituciones</span></div>
                 <div class="tool-pill"><span class="material-symbols-outlined">apartment</span><span data-i18n="tool_vida">Vida Escolar</span></div>
                 <div class="tool-pill"><span class="material-symbols-outlined">hub</span><span data-i18n="tool_grupos">Plataforma de Grupos</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">sync</span><span data-i18n="tool_sync">Sincronización Autonómica</span></div>
+                <div class="tool-pill"><span class="material-symbols-outlined">smartphone</span><span data-i18n="tool_cuaderno">Cuaderno del Profesor</span></div>
             </div>
+            <p class="sync-detail rv d4" data-i18n="sync_detail">Sincronización total y sin errores con las Consejerías de Educación: Raíces, Séneca, ITACA, Rayuela, Plumier y Gestión CS.</p>
             <div class="eco-teaser rv d4">
                 <p data-i18n="eco_teaser">Y algo que nadie ha visto aún.</p>
                 <span class="teaser-hint" data-i18n="eco_teaser_hint">Se desvelará en la keynote →</span>
@@ -302,14 +319,31 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
     </div>
 </section>
 
+<section class="authority rv">
+    <div class="container">
+        <div class="authority-card">
+            <span class="section-label" data-i18n="auth_label">Alcance global</span>
+            <h2 style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:1.5rem" data-i18n="auth_title">El único estándar diseñado para Grupos Educativos</h2>
+            <p style="font-size:1.05rem;line-height:1.7;color:var(--text-muted);max-width:680px" data-i18n="auth_desc">Control total a través de un Panel Matriz multi-centro. Reporting consolidado y gobierno centralizado en tiempo real para todas tus sedes. La tecnología que ya es el motor en colegios de España, EE.&nbsp;UU. (Miami), Chile, Arabia Saudí y Qatar.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem">
+                <span class="auth-badge">IB</span>
+                <span class="auth-badge">LOMLOE</span>
+                <span class="auth-badge" data-i18n="cur_brit">Británico</span>
+                <span class="auth-badge" data-i18n="cur_amer">Americano</span>
+                <span class="auth-badge" data-i18n="cur_aus">Australiano</span>
+            </div>
+        </div>
+    </div>
+</section>
+
 <section class="agenda" id="agenda">
     <div class="container text-center"><span class="section-label rv" data-i18n="agenda_label">7 de mayo</span><h2 class="section-title rv d1" data-i18n="agenda_title">Agenda Oficial</h2></div>
     <div class="container"><div class="agenda-inner">
-        <div class="tl-item rv d1"><div class="tl-time">11:00</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_1">Recepción y Brunch de Bienvenida</div></div>
+        <div class="tl-item rv d1"><div class="tl-time">11:00</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_1">Coffee Brunch de Bienvenida</div></div>
         <div class="tl-item rv d1"><div class="tl-time">11:45</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_2">Apertura de Puertas</div></div>
         <div class="tl-item rv d2"><div class="tl-time hl">12:00</div><div class="tl-dot hl"></div><div class="tl-content hl" data-i18n="ag_3">Keynote — El Futuro del ERP con Nuela</div></div>
         <div class="tl-item rv d2"><div class="tl-time">13:30</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_4">Cóctel de Networking</div></div>
-        <div class="tl-item rv d3"><div class="tl-time">14:15</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_5">Almuerzo de Gala</div></div>
+        <div class="tl-item rv d3"><div class="tl-time">14:15</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_5">Almuerzo de Networking</div></div>
         <div class="tl-item rv d4"><div class="tl-time">16:00</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_6">Workshops especializados por perfil</div></div>
     </div>
     <div class="ws-grid rv d4">
@@ -335,14 +369,18 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
         </div>
     </div>
     <div class="agenda-inner">
-        <div class="tl-item rv d5"><div class="tl-time">19:30</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_7">Cóctel y Cena de Despedida</div></div>
+        <div class="tl-item rv d5"><div class="tl-time hl">19:00</div><div class="tl-dot hl"></div><div class="tl-content hl" data-i18n="ag_8">Clausura con Sorpresa</div></div>
+        <div class="tl-item rv d5"><div class="tl-time">19:30</div><div class="tl-dot"></div><div class="tl-content" data-i18n="ag_7">Cóctel de Despedida</div></div>
     </div></div>
 </section>
 
 <section class="mia-section rv" id="mia">
-    <div class="container text-center"><span class="section-label" data-i18n="mia_label">IA nativa en acción</span><h2 class="section-title" data-i18n="mia_title">Así habla MIA con tu equipo</h2><p class="section-desc" data-i18n="mia_desc">Tu asistente de gestión escolar con IA. Detecta, resuelve y notifica — sin que tengas que levantar un dedo.</p></div>
+    <div class="container text-center"><span class="section-label" data-i18n="mia_label">IA nativa en acción</span><h2 class="section-title" data-i18n="mia_title">Tu nuevo asistente invisible en acción</h2><p class="section-desc" data-i18n="mia_desc">Tu asistente de gestión escolar con IA. Detecta, resuelve y notifica — sin que tengas que levantar un dedo.</p></div>
     <div class="container"><div class="mia-mockup">
-        <div class="mia-bar"><img src="https://www.nuela.ai/images/lia-logo.png" alt="MIA" class="mia-avatar"><div><div class="mia-name">MIA AI</div><div class="mia-status-row"><span class="mia-dot-live"></span><span class="mia-status-text">Online</span></div></div></div>
+        <div class="mia-bar">
+            <div style="width:32px;height:32px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;border-radius:8px"><span class="material-symbols-outlined" style="font-size:1.2rem;color:var(--accent)">smart_toy</span></div>
+            <div><div class="mia-name">IA Nativa</div><span style="font-size:.6rem;color:var(--amber);font-weight:700;letter-spacing:.08em;text-transform:uppercase">Identidad clasificada</span><div class="mia-status-row"><span class="mia-dot-live"></span><span class="mia-status-text">Online</span></div></div>
+        </div>
         <div class="mia-body">
             <div class="bubble b-ai bubble-rv bd1"><p data-i18n="mia_1">Hola 👋 He detectado un correo de baja de Marta Gómez (Matemáticas) para mañana.</p></div>
             <div class="bubble b-ai bubble-rv bd2"><p data-i18n="mia_2">He revisado el cuadrante: Carlos Ruiz es la mejor opción. Tiene guardia a esa hora.</p></div>
@@ -357,15 +395,27 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
     <div class="container text-center"><span class="section-label rv" data-i18n="spk_label">Anfitrión de la Keynote</span><h2 class="section-title rv d1" data-i18n="spk_title">Conoce al presentador</h2></div>
     <div class="container"><div class="speaker-grid rv d2">
         <img src="assets/david_giner.jpg" alt="David Giner" class="speaker-photo">
-        <div class="speaker-info"><h3>David Giner</h3><div class="speaker-role" data-i18n="spk_role">CEO & Fundador, Nuela.ai</div><p class="speaker-bio" data-i18n="spk_bio">Liderando la transición hacia una gestión escolar inteligente, presentará la visión detrás de la ALL-IN PLATFORM y cómo la IA nativa está redefiniendo la operativa de los colegios más prestigiosos.</p><blockquote class="speaker-quote" data-i18n="spk_quote">"No estamos creando software; estamos devolviendo el tiempo a quienes realmente educan."</blockquote></div>
+        <div class="speaker-info"><h3>David Giner</h3><div class="speaker-role" data-i18n="spk_role">CEO & Fundador, Nuela.ai</div><p class="speaker-bio" data-i18n="spk_bio">Liderando la transición hacia una gestión escolar inteligente, presentará la visión detrás de la plataforma todo-en-uno y cómo la IA nativa está redefiniendo la operativa de los colegios más prestigiosos.</p><blockquote class="speaker-quote" data-i18n="spk_quote">"No estamos creando software; estamos devolviendo el tiempo a quienes realmente educan."</blockquote></div>
     </div></div>
+</section>
+
+<section class="media-section rv">
+    <div class="container text-center">
+        <span class="section-label" data-i18n="media_label">Repercusión</span>
+        <h2 class="section-title" style="font-size:clamp(1.8rem,3.5vw,2.6rem)" data-i18n="media_title">Medios de comunicación que asistirán al evento</h2>
+        <div class="media-logos">
+            <img src="assets/logo-magisterio.png" alt="Magisterio" class="media-logo">
+            <img src="assets/logo-siena.png" alt="Siena Educación" class="media-logo">
+        </div>
+    </div>
 </section>
 
 <section class="register" id="register">
     <div class="container text-center"><span class="section-label rv" data-i18n="reg_label">Acceso por invitación</span><h2 class="section-title rv d1" data-i18n="reg_title">Solicita tu Invitación</h2></div>
     <div class="container">
-        <div class="scarcity-banner rv d2"><span class="material-symbols-outlined">local_fire_department</span><p data-i18n="scarcity">Aforo limitado a 150 personas. Todas las solicitudes pasan por aprobación del equipo de Nuela.</p></div>
+        <div class="scarcity-banner rv d2"><span class="material-symbols-outlined">local_fire_department</span><p data-i18n="scarcity">Aforo limitado a 400 personas. Todas las solicitudes pasan por aprobación del equipo de Nuela.</p></div>
         <div class="reg-card rv d3">
+            <p class="roi-hook" data-i18n="roi_hook">Solicita tu invitación y descubre cómo optimizar tu estructura de costes operativos mientras devuelves cientos de horas a tu equipo docente.</p>
             <p class="reg-context" data-i18n="reg_context">Completa el formulario con los datos de tu institución y los asistentes. Recibirás la confirmación de tu invitación en las próximas 48h.</p>
             <form id="mainForm">
                 <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
@@ -438,11 +488,13 @@ h1,h2,h3,h4{font-weight:800;color:var(--text);letter-spacing:-0.035em;line-heigh
 
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
-const i18n={es:{nav_cta:"Solicitar Invitación",nav_cta_short:"Inscripción",hero_badge:"Plazas limitadas — Solo 150 invitados",hero_title:"The Evening<br>Keynote",hero_date:"7 de mayo 2026 · Madrid",hero_sub:"El lanzamiento nacional de la plataforma todo-en-uno que está redefiniendo la gestión escolar con IA nativa.",hero_cta:"Solicitar Invitación",cd_days:"Días",cd_hours:"Horas",cd_mins:"Min",cd_secs:"Seg",trust:"La IA nativa en la que ya confían los grupos educativos líderes y los colegios más innovadores del país.",pillars_label:"¿Por qué asistir?",pillars_title:"Una experiencia diseñada para directivos",p1_title:"Tiempo para Educar",p1_desc:"Descubre el ecosistema inteligente que automatiza la gestión escolar y devuelve la prioridad a tus docentes.",p1_tag:"-45% Carga Admin",p2_title:"Keynote de Primer Nivel",p2_desc:"Una presentación con despliegue tecnológico diseñada para desafiar el status quo de la gestión en colegios.",p2_tag:"Formato Apple-Style",p3_title:"Networking C-Level",p3_desc:"Alta gastronomía y espacios exclusivos para generar sinergias entre los directivos más innovadores.",p3_tag:"150 Directivos",eco_label:"Primicia nacional",eco_title_1:"Presentamos la",eco_subtitle:"Un solo ecosistema para toda la gestión de tu colegio. Sin integraciones, sin duplicidades, sin excusas.",eco_hero_1:"El único software que unifica",eco_hero_2:"SIS + ERP + LMS",eco_hero_desc:"Centraliza el área Académica, RRHH, Finanzas y la Comunicación con familias en un solo ecosistema inteligente. Diseñado para todos los currículos.",cur_brit:"BRITÁNICO",cur_amer:"AMERICANO",tool_eval:"Evaluaciones",tool_fin:"Finanzas",tool_rrhh:"Recursos Humanos",tool_horarios:"Horarios",tool_sust:"Sustituciones",tool_vida:"Vida Escolar",tool_grupos:"Plataforma de Grupos",eco_teaser:"Y algo que nadie ha visto aún.",eco_teaser_hint:"Se desvelará en la keynote →",agenda_label:"7 de mayo",agenda_title:"Agenda Oficial",ag_1:"Recepción y Brunch de Bienvenida",ag_2:"Apertura de Puertas",ag_3:"Keynote — El Futuro del ERP con Nuela",ag_4:"Cóctel de Networking",ag_5:"Almuerzo de Gala",ag_6:"Workshops especializados por perfil",ag_7:"Cóctel y Cena de Despedida",ws1_title:"Académico & Operaciones",ws1_audience:"Para jefes de estudio",ws1_topics:"Horarios · Sustituciones · Evaluaciones · Vida escolar (comedor, recogida, rutas…)",ws2_title:"Recursos Humanos",ws2_audience:"Para responsables de RRHH",ws2_topics:"Gestión de personal, contratos, ausencias y documentación",ws3_title:"Finanzas & Normativa",ws3_audience:"Para responsables financieros",ws3_topics:"Facturación, cobros, presupuestos, eficiencia y cumplimiento normativo",ws4_title:"Plataforma de Grupos",ws4_audience:"Para directores generales multi-centro",ws4_topics:"Reporting consolidado, benchmarking y gobierno centralizado",mia_label:"IA nativa en acción",mia_title:"Así habla MIA con tu equipo",mia_desc:"Tu asistente de gestión escolar con IA. Detecta, resuelve y notifica — sin que tengas que levantar un dedo.",mia_1:"Hola 👋 He detectado un correo de baja de Marta Gómez (Matemáticas) para mañana.",mia_2:"He revisado el cuadrante: Carlos Ruiz es la mejor opción. Tiene guardia a esa hora.",mia_3:"¿Quieres que gestione la sustitución y les notifique a ambos ahora mismo?",mia_4:"Sí, adelante.",mia_5:"Hecho ✅ Calendario actualizado y avisos enviados.",spk_label:"Anfitrión de la Keynote",spk_title:"Conoce al presentador",spk_role:"CEO & Fundador, Nuela.ai",spk_bio:"Liderando la transición hacia una gestión escolar inteligente, presentará la visión detrás de la ALL-IN PLATFORM y cómo la IA nativa está redefiniendo la operativa de los colegios más prestigiosos.",spk_quote:"\"No estamos creando software; estamos devolviendo el tiempo a quienes realmente educan.\"",reg_label:"Acceso por invitación",reg_title:"Solicita tu Invitación",scarcity:"Aforo limitado a 150 personas. Todas las solicitudes pasan por aprobación del equipo de Nuela.",reg_context:"Completa el formulario con los datos de tu institución y los asistentes. Recibirás la confirmación de tu invitación en las próximas 48h.",step_1:"Paso 1",step_2:"Paso 2",step_3:"Paso 3",s1_title:"Tus datos",s2_title:"Tu institución",s3_title:"Asistentes",lbl_name:"Nombre *",lbl_surname:"Apellidos *",lbl_email:"Email Profesional *",lbl_phone:"Teléfono *",lbl_role:"Cargo *",lbl_entity_type:"Tipo de institución *",ent_colegio:"Colegio Independiente",ent_colegio_detail:"Hasta 3 invitaciones",ent_grupo:"Grupo Educativo",ent_grupo_detail:"Hasta 5 invitaciones",lbl_school:"Nombre del Centro / Grupo *",lbl_interests:"Áreas de interés principales *",int_1:"Finanzas",int_2:"RRHH",int_3:"Marketing",int_4:"Académico",int_5:"Dirección General",int_6:"Administración",btn_next:"Continuar →",btn_prev:"Atrás",btn_submit:"Enviar Solicitud",ticket_info_pre:"Tu institución tiene derecho a",ticket_info_post:"invitaciones. Tú ya estás incluido como asistente #1.",att_you:"Tú — Asistente #1",add_attendee:"Añadir asistente",approval_notice:"Todas las solicitudes son revisadas por el equipo de Nuela. Recibirás un email de confirmación (o lista de espera) en un máximo de 48 horas laborables.",success_title:"Solicitud recibida",success_sub:"Nuestro equipo revisará tu solicitud y recibirás confirmación por email en un máximo de 48h. ¡Gracias por tu interés!",ft_desc:"Automatizando el futuro de la educación con IA nativa.",ft_h1:"Evento",ft_h2:"Síguenos",ft_platform:"Platform",ft_agenda:"Agenda",ft_reg:"Inscripción",ft_copy:"&copy; 2026 Nuela Technology Partners. Todos los derechos reservados.",val_interest:"Por favor, selecciona al menos un área de interés.",val_entity:"Selecciona un tipo de institución.",att_label:"Asistente"},
-en:{nav_cta:"Request Invitation",nav_cta_short:"Register",hero_badge:"Limited seats — Only 150 guests",hero_title:"The Evening<br>Keynote",hero_date:"May 7, 2026 · Madrid",hero_sub:"The national launch of the all-in-one platform redefining school management with native AI.",hero_cta:"Request Invitation",cd_days:"Days",cd_hours:"Hours",cd_mins:"Min",cd_secs:"Sec",trust:"The native AI trusted by leading educational groups and the most innovative schools in the country.",pillars_label:"Why attend?",pillars_title:"An experience designed for executives",p1_title:"Time to Educate",p1_desc:"Discover the intelligent ecosystem that automates school management and gives priority back to your teachers.",p1_tag:"-45% Admin Load",p2_title:"World-Class Keynote",p2_desc:"A visionary presentation with technology deployment designed to challenge the status quo in schools.",p2_tag:"Apple-Style Format",p3_title:"C-Level Networking",p3_desc:"Gourmet dining and exclusive spaces to create synergies among the most innovative school leaders.",p3_tag:"150 Directors",eco_label:"National premiere",eco_title_1:"Introducing the",eco_subtitle:"One ecosystem for your entire school. No integrations, no duplicates, no excuses.",eco_hero_1:"The only software that unifies",eco_hero_2:"SIS + ERP + LMS",eco_hero_desc:"Centralizes Academic, HR, Finance, and Family Communication in one intelligent ecosystem. Designed for all curricula.",cur_brit:"BRITISH",cur_amer:"AMERICAN",tool_eval:"Assessments",tool_fin:"Finance",tool_rrhh:"Human Resources",tool_horarios:"Scheduling",tool_sust:"Substitutions",tool_vida:"School Life",tool_grupos:"Groups Platform",eco_teaser:"And something nobody has seen yet.",eco_teaser_hint:"To be revealed at the keynote →",agenda_label:"May 7",agenda_title:"Official Agenda",ag_1:"Reception & Welcome Brunch",ag_2:"Doors Open",ag_3:"Keynote — The Future of ERP with Nuela",ag_4:"Networking Cocktail",ag_5:"Gala Lunch",ag_6:"Specialized workshops by role",ag_7:"Farewell Cocktail & Dinner",ws1_title:"Academic & Operations",ws1_audience:"For heads of studies",ws1_topics:"Scheduling · Substitutions · Assessments · School life (canteen, pickup, routes…)",ws2_title:"Human Resources",ws2_audience:"For HR managers",ws2_topics:"Staff management, contracts, absences and documentation",ws3_title:"Finance & Compliance",ws3_audience:"For finance managers",ws3_topics:"Billing, collections, budgets, efficiency and regulatory compliance",ws4_title:"Groups Platform",ws4_audience:"For multi-campus directors",ws4_topics:"Consolidated reporting, benchmarking and centralized governance",mia_label:"Native AI in action",mia_title:"This is how MIA works with your team",mia_desc:"Your AI school management assistant. Detects, resolves, and notifies — without you lifting a finger.",mia_1:"Hi 👋 I've detected a leave request from Marta Gómez (Math) for tomorrow.",mia_2:"I've checked the schedule: Carlos Ruiz is the best option. He has a duty period at that time.",mia_3:"Want me to manage the substitution and notify them both right now?",mia_4:"Yes, go ahead.",mia_5:"Done ✅ Calendar updated and notifications sent.",spk_label:"Keynote Host",spk_title:"Meet the presenter",spk_role:"CEO & Founder, Nuela.ai",spk_bio:"Leading the transition to intelligent school management, he will present the vision behind the ALL-IN PLATFORM and how native AI is redefining operations at the most prestigious schools.",spk_quote:"\"We are not creating software; we are giving time back to those who truly educate.\"",reg_label:"By invitation only",reg_title:"Request Your Invitation",scarcity:"Limited to 150 attendees. All requests are reviewed and approved by the Nuela team.",reg_context:"Fill in the form with your institution details and attendees. You'll receive your invitation confirmation within 48h.",step_1:"Step 1",step_2:"Step 2",step_3:"Step 3",s1_title:"Your details",s2_title:"Your institution",s3_title:"Attendees",lbl_name:"First Name *",lbl_surname:"Last Name *",lbl_email:"Professional Email *",lbl_phone:"Phone *",lbl_role:"Role *",lbl_entity_type:"Institution type *",ent_colegio:"Independent School",ent_colegio_detail:"Up to 3 invitations",ent_grupo:"Educational Group",ent_grupo_detail:"Up to 5 invitations",lbl_school:"School / Group Name *",lbl_interests:"Primary areas of interest *",int_1:"Finance",int_2:"HR",int_3:"Marketing",int_4:"Academic",int_5:"General Management",int_6:"Administration",btn_next:"Continue →",btn_prev:"Back",btn_submit:"Send Request",ticket_info_pre:"Your institution is entitled to",ticket_info_post:"invitations. You're already included as attendee #1.",att_you:"You — Attendee #1",add_attendee:"Add attendee",approval_notice:"All requests are reviewed by the Nuela team. You'll receive a confirmation (or waitlist) email within 48 business hours.",success_title:"Request received",success_sub:"Our team will review your request and you'll receive confirmation via email within 48h. Thank you for your interest!",ft_desc:"Automating the future of education with native AI.",ft_h1:"Event",ft_h2:"Follow Us",ft_platform:"Platform",ft_agenda:"Agenda",ft_reg:"Registration",ft_copy:"&copy; 2026 Nuela Technology Partners. All rights reserved.",val_interest:"Please select at least one area of interest.",val_entity:"Please select an institution type.",att_label:"Attendee"}};
+const i18n={es:{nav_cta:"Solicitar Invitación",nav_cta_short:"Inscripción",hero_badge:"Plazas limitadas — Solo por invitación",hero_title:"El futuro del<br>ERP Educativo",hero_date:"7 de mayo 2026 · Madrid",hero_sub:"El lanzamiento internacional de la plataforma todo-en-uno que está redefiniendo la gestión educativa con IA nativa.",hero_cta:"Solicitar Invitación",seats_loading:"Quedan pocas plazas",trust:"La IA nativa en la que ya confían los grupos educativos líderes y los colegios más innovadores del país.",pillars_label:"¿Por qué asistir?",pillars_title:"Una experiencia diseñada para directivos",p1_title:"Tiempo para Educar",p1_desc:"Descubre el ecosistema inteligente que automatiza la gestión escolar y devuelve la prioridad a tus docentes.",p1_tag:"-45% Carga Admin",p2_title:"Keynote de Primer Nivel",p2_desc:"Una presentación con despliegue tecnológico diseñada para desafiar el status quo de la gestión en colegios.",p2_tag:"Formato Apple-Style",p3_title:"Networking C-Level",p3_desc:"Alta gastronomía y espacios exclusivos para generar sinergias entre los directivos más innovadores.",p3_tag:"Networking Exclusivo",p4_title:"Cóctel & Entorno de Vanguardia",p4_desc:"Cierra la jornada con coctelería de autor en un espacio singular, equipado con el mayor despliegue tecnológico e inmersivo de la ciudad.",p4_tag:"Experiencia Inmersiva",eco_label:"Primicia nacional",eco_title_1:"Presentamos la",eco_subtitle:"Un solo ecosistema para toda la gestión de tu colegio. Sin integraciones complejas, sin duplicidades de datos, sin silos de información.",eco_hero_1:"El único software que unifica",eco_hero_2:"SIS + ERP + LMS",eco_hero_desc:"Centraliza el área Académica, RRHH, Finanzas y la Comunicación con familias en un solo ecosistema inteligente. Diseñado para todos los currículos.",cur_brit:"BRITÁNICO",cur_amer:"AMERICANO",cur_aus:"Australiano",tool_eval:"Evaluaciones",tool_fin:"Finanzas",tool_rrhh:"Recursos Humanos",tool_horarios:"Horarios",tool_sust:"Sustituciones",tool_vida:"Vida Escolar",tool_grupos:"Plataforma de Grupos",tool_sync:"Sincronización Autonómica",tool_cuaderno:"Cuaderno del Profesor",sync_detail:"Sincronización total y sin errores con las Consejerías de Educación: Raíces, Séneca, ITACA, Rayuela, Plumier y Gestión CS.",eco_teaser:"Y algo que nadie ha visto aún.",eco_teaser_hint:"Se desvelará en la keynote →",auth_label:"Alcance global",auth_title:"El único estándar diseñado para Grupos Educativos",auth_desc:"Control total a través de un Panel Matriz multi-centro. Reporting consolidado y gobierno centralizado en tiempo real para todas tus sedes. La tecnología que ya es el motor en colegios de España, EE.&nbsp;UU. (Miami), Chile, Arabia Saudí y Qatar.",agenda_label:"7 de mayo",agenda_title:"Agenda Oficial",ag_1:"Coffee Brunch de Bienvenida",ag_2:"Apertura de Puertas",ag_3:"Keynote — El Futuro del ERP con Nuela",ag_4:"Cóctel de Networking",ag_5:"Almuerzo de Networking",ag_6:"Workshops especializados por perfil",ag_7:"Cóctel de Despedida",ag_8:"Clausura con Sorpresa",ws1_title:"Académico & Operaciones",ws1_audience:"Para jefes de estudio",ws1_topics:"Horarios · Sustituciones · Evaluaciones · Vida escolar (comedor, recogida, rutas…)",ws2_title:"Recursos Humanos",ws2_audience:"Para responsables de RRHH",ws2_topics:"Gestión de personal, contratos, ausencias y documentación",ws3_title:"Finanzas & Normativa",ws3_audience:"Para responsables financieros",ws3_topics:"Facturación, cobros, presupuestos, eficiencia y cumplimiento normativo",ws4_title:"Plataforma de Grupos",ws4_audience:"Para directores generales multi-centro",ws4_topics:"Reporting consolidado, benchmarking y gobierno centralizado",mia_label:"IA nativa en acción",mia_title:"Tu nuevo asistente invisible en acción",mia_desc:"Tu asistente de gestión escolar con IA. Detecta, resuelve y notifica — sin que tengas que levantar un dedo.",mia_1:"Hola 👋 He detectado un correo de baja de Marta Gómez (Matemáticas) para mañana.",mia_2:"He revisado el cuadrante: Carlos Ruiz es la mejor opción. Tiene guardia a esa hora.",mia_3:"¿Quieres que gestione la sustitución y les notifique a ambos ahora mismo?",mia_4:"Sí, adelante.",mia_5:"Hecho ✅ Calendario actualizado y avisos enviados.",spk_label:"Anfitrión de la Keynote",spk_title:"Conoce al presentador",spk_role:"CEO & Fundador, Nuela.ai",spk_bio:"Liderando la transición hacia una gestión escolar inteligente, presentará la visión detrás de la plataforma todo-en-uno y cómo la IA nativa está redefiniendo la operativa de los colegios más prestigiosos.",spk_quote:"\"No estamos creando software; estamos devolviendo el tiempo a quienes realmente educan.\"",media_label:"Repercusión",media_title:"Medios de comunicación que asistirán al evento",reg_label:"Acceso por invitación",reg_title:"Solicita tu Invitación",scarcity:"Aforo limitado a 400 personas. Todas las solicitudes pasan por aprobación del equipo de Nuela.",roi_hook:"Solicita tu invitación y descubre cómo optimizar tu estructura de costes operativos mientras devuelves cientos de horas a tu equipo docente.",reg_context:"Completa el formulario con los datos de tu institución y los asistentes. Recibirás la confirmación de tu invitación en las próximas 48h.",step_1:"Paso 1",step_2:"Paso 2",step_3:"Paso 3",s1_title:"Tus datos",s2_title:"Tu institución",s3_title:"Asistentes",lbl_name:"Nombre *",lbl_surname:"Apellidos *",lbl_email:"Email Profesional *",lbl_phone:"Teléfono *",lbl_role:"Cargo *",lbl_entity_type:"Tipo de institución *",ent_colegio:"Colegio Independiente",ent_colegio_detail:"Hasta 3 invitaciones",ent_grupo:"Grupo Educativo",ent_grupo_detail:"Hasta 5 invitaciones",lbl_school:"Nombre del Centro / Grupo *",lbl_interests:"Áreas de interés principales *",int_1:"Finanzas",int_2:"RRHH",int_3:"Marketing",int_4:"Académico",int_5:"Dirección General",int_6:"Administración",btn_next:"Continuar →",btn_prev:"Atrás",btn_submit:"Enviar Solicitud",ticket_info_pre:"Tu institución tiene derecho a",ticket_info_post:"invitaciones. Tú ya estás incluido como asistente #1.",att_you:"Tú — Asistente #1",add_attendee:"Añadir asistente",approval_notice:"Todas las solicitudes son revisadas por el equipo de Nuela. Recibirás un email de confirmación (o lista de espera) en un máximo de 48 horas laborables.",success_title:"Solicitud recibida",success_sub:"Nuestro equipo revisará tu solicitud y recibirás confirmación por email en un máximo de 48h. ¡Gracias por tu interés!",ft_desc:"Automatizando el futuro de la educación con IA nativa.",ft_h1:"Evento",ft_h2:"Síguenos",ft_platform:"Platform",ft_agenda:"Agenda",ft_reg:"Inscripción",ft_copy:"&copy; 2026 Nuela Technology Partners. Todos los derechos reservados.",val_interest:"Por favor, selecciona al menos un área de interés.",val_entity:"Selecciona un tipo de institución.",att_label:"Asistente"},
+en:{nav_cta:"Request Invitation",nav_cta_short:"Register",hero_badge:"Limited seats — By invitation only",hero_title:"The future of<br>Educational ERP",hero_date:"May 7, 2026 · Madrid",hero_sub:"The international launch of the all-in-one platform redefining educational management with native AI.",hero_cta:"Request Invitation",seats_loading:"Few seats remaining",trust:"The native AI trusted by leading educational groups and the most innovative schools in the country.",pillars_label:"Why attend?",pillars_title:"An experience designed for executives",p1_title:"Time to Educate",p1_desc:"Discover the intelligent ecosystem that automates school management and gives priority back to your teachers.",p1_tag:"-45% Admin Load",p2_title:"World-Class Keynote",p2_desc:"A visionary presentation with technology deployment designed to challenge the status quo in schools.",p2_tag:"Apple-Style Format",p3_title:"C-Level Networking",p3_desc:"Gourmet dining and exclusive spaces to create synergies among the most innovative school leaders.",p3_tag:"Exclusive Networking",p4_title:"Cocktail & Cutting-Edge Venue",p4_desc:"End the day with signature cocktails in a singular space, featuring the city's most impressive immersive technology deployment.",p4_tag:"Immersive Experience",eco_label:"National premiere",eco_title_1:"Introducing the",eco_subtitle:"One ecosystem for your entire school. No complex integrations, no data duplication, no information silos.",eco_hero_1:"The only software that unifies",eco_hero_2:"SIS + ERP + LMS",eco_hero_desc:"Centralizes Academic, HR, Finance, and Family Communication in one intelligent ecosystem. Designed for all curricula.",cur_brit:"BRITISH",cur_amer:"AMERICAN",cur_aus:"Australian",tool_eval:"Assessments",tool_fin:"Finance",tool_rrhh:"Human Resources",tool_horarios:"Scheduling",tool_sust:"Substitutions",tool_vida:"School Life",tool_grupos:"Groups Platform",tool_sync:"Regional Sync",tool_cuaderno:"Teacher Planner",sync_detail:"",eco_teaser:"And something nobody has seen yet.",eco_teaser_hint:"To be revealed at the keynote →",auth_label:"Global reach",auth_title:"The only standard designed for Educational Groups",auth_desc:"Total control through a multi-campus Matrix Panel. Consolidated reporting and centralized governance in real time across all your campuses. The technology already powering schools in Spain, USA (Miami), Chile, Saudi Arabia and Qatar.",agenda_label:"May 7",agenda_title:"Official Agenda",ag_1:"Welcome Coffee Brunch",ag_2:"Doors Open",ag_3:"Keynote — The Future of ERP with Nuela",ag_4:"Networking Cocktail",ag_5:"Networking Lunch",ag_6:"Specialized workshops by role",ag_7:"Farewell Cocktail",ag_8:"Closing with a Surprise",ws1_title:"Academic & Operations",ws1_audience:"For heads of studies",ws1_topics:"Scheduling · Substitutions · Assessments · School life (canteen, pickup, routes…)",ws2_title:"Human Resources",ws2_audience:"For HR managers",ws2_topics:"Staff management, contracts, absences and documentation",ws3_title:"Finance & Compliance",ws3_audience:"For finance managers",ws3_topics:"Billing, collections, budgets, efficiency and regulatory compliance",ws4_title:"Groups Platform",ws4_audience:"For multi-campus directors",ws4_topics:"Consolidated reporting, benchmarking and centralized governance",mia_label:"Native AI in action",mia_title:"Your new invisible assistant in action",mia_desc:"Your AI school management assistant. Detects, resolves, and notifies — without you lifting a finger.",mia_1:"Hi 👋 I've detected a leave request from Marta Gómez (Math) for tomorrow.",mia_2:"I've checked the schedule: Carlos Ruiz is the best option. He has a duty period at that time.",mia_3:"Want me to manage the substitution and notify them both right now?",mia_4:"Yes, go ahead.",mia_5:"Done ✅ Calendar updated and notifications sent.",spk_label:"Keynote Host",spk_title:"Meet the presenter",spk_role:"CEO & Founder, Nuela.ai",spk_bio:"Leading the transition to intelligent school management, he will present the vision behind the all-in-one platform and how native AI is redefining operations at the most prestigious schools.",spk_quote:"\"We are not creating software; we are giving time back to those who truly educate.\"",media_label:"Media coverage",media_title:"Media outlets attending the event",reg_label:"By invitation only",reg_title:"Request Your Invitation",scarcity:"Limited to 400 attendees. All requests are reviewed and approved by the Nuela team.",roi_hook:"Request your invitation and discover how to optimize your operational cost structure while giving hundreds of hours back to your teaching team.",reg_context:"Fill in the form with your institution details and attendees. You'll receive your invitation confirmation within 48h.",step_1:"Step 1",step_2:"Step 2",step_3:"Step 3",s1_title:"Your details",s2_title:"Your institution",s3_title:"Attendees",lbl_name:"First Name *",lbl_surname:"Last Name *",lbl_email:"Professional Email *",lbl_phone:"Phone *",lbl_role:"Role *",lbl_entity_type:"Institution type *",ent_colegio:"Independent School",ent_colegio_detail:"Up to 3 invitations",ent_grupo:"Educational Group",ent_grupo_detail:"Up to 5 invitations",lbl_school:"School / Group Name *",lbl_interests:"Primary areas of interest *",int_1:"Finance",int_2:"HR",int_3:"Marketing",int_4:"Academic",int_5:"General Management",int_6:"Administration",btn_next:"Continue →",btn_prev:"Back",btn_submit:"Send Request",ticket_info_pre:"Your institution is entitled to",ticket_info_post:"invitations. You're already included as attendee #1.",att_you:"You — Attendee #1",add_attendee:"Add attendee",approval_notice:"All requests are reviewed by the Nuela team. You'll receive a confirmation (or waitlist) email within 48 business hours.",success_title:"Request received",success_sub:"Our team will review your request and you'll receive confirmation via email within 48h. Thank you for your interest!",ft_desc:"Automating the future of education with native AI.",ft_h1:"Event",ft_h2:"Follow Us",ft_platform:"Platform",ft_agenda:"Agenda",ft_reg:"Registration",ft_copy:"&copy; 2026 Nuela Technology Partners. All rights reserved.",val_interest:"Please select at least one area of interest.",val_entity:"Please select an institution type.",att_label:"Attendee"}};
 
 let lang='es';
-const setLang=(l)=>{lang=l;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(i18n[l][k])el.innerHTML=i18n[l][k]});document.querySelector('.curr-lang').textContent=l.toUpperCase();document.documentElement.lang=l};
+const setLang=(l)=>{lang=l;document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.getAttribute('data-i18n');if(i18n[l][k])el.innerHTML=i18n[l][k]});document.querySelector('.curr-lang').textContent=l.toUpperCase();document.documentElement.lang=l;
+const syncEl=document.querySelector('.sync-detail');if(syncEl)syncEl.style.display=l==='es'?'block':'none';
+};
 setLang(lang);
 const sw=document.getElementById('langSwitcher');
 if(sw){sw.addEventListener('click',e=>{e.stopPropagation();sw.classList.toggle('open')});sw.querySelectorAll('.lang-opt').forEach(o=>{o.addEventListener('click',e=>{setLang(e.target.dataset.value);sw.classList.remove('open')})});document.addEventListener('click',()=>sw.classList.remove('open'))}
@@ -453,13 +505,7 @@ const rvObs=new IntersectionObserver((entries,obs)=>{entries.forEach(e=>{if(e.is
 rvEls.forEach(el=>rvObs.observe(el));
 setTimeout(()=>{rvEls.forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight)el.classList.add('on')})},80);
 
-// Countdown
-const eventDate=new Date('2026-05-07T11:00:00+02:00');
-const pad=n=>String(n).padStart(2,'0');
-const updateCD=()=>{const diff=eventDate-new Date();if(diff<=0){document.getElementById('countdown').innerHTML='<p style="color:var(--accent);font-weight:700">El evento es hoy</p>';return}document.getElementById('cdDays').textContent=Math.floor(diff/864e5);document.getElementById('cdHours').textContent=pad(Math.floor(diff%864e5/36e5));document.getElementById('cdMins').textContent=pad(Math.floor(diff%36e5/6e4));document.getElementById('cdSecs').textContent=pad(Math.floor(diff%6e4/1e3))};
-updateCD();setInterval(updateCD,1000);
-
-// MIA bubbles
+// IA bubbles
 const miaSec=document.querySelector('.mia-section');
 if(miaSec){new IntersectionObserver((entries,obs)=>{entries.forEach(e=>{if(e.isIntersecting){miaSec.classList.add('anim');obs.unobserve(e.target)}})},{threshold:.25}).observe(miaSec)}
 
@@ -509,6 +555,11 @@ payload.append('TipoEntidad',d.TipoEntidad||'-');payload.append('Centro',d.Centr
 const attCards=attendeeList.querySelectorAll('.att-card:not(.primary)');payload.append('NumAsistentesExtra',attCards.length);
 attCards.forEach((card,i)=>{const inputs=card.querySelectorAll('input');payload.append('Asistente'+(i+2)+'_Nombre',inputs[0]?.value||'-');payload.append('Asistente'+(i+2)+'_Apellidos',inputs[1]?.value||'-');payload.append('Asistente'+(i+2)+'_Email',inputs[2]?.value||'-');payload.append('Asistente'+(i+2)+'_Cargo',inputs[3]?.value||'-')});
 fetch(SCRIPT_URL,{method:'POST',body:payload}).then(()=>{form.querySelectorAll('.progress-track,.step-labels,.f-step').forEach(el=>el.style.display='none');const suc=document.getElementById('formSuccess');if(suc){suc.classList.remove('hidden');setTimeout(()=>suc.style.opacity='1',10)}}).catch(()=>{if(btn){btn.textContent='Error — Reintentar';btn.disabled=false;btn.style.opacity='1'}})})}
+
+// Async seats counter
+const SEATS_TOTAL=400;
+const COUNTER_URL='https://script.google.com/macros/s/AKfycbyLVnsRGeQ7M2yfCZVYdFbXHuRJrq3q5lA5FKnsVzVQeQmLKpHx_cia8z4IUnGtEeX_ZA/exec';
+fetch(COUNTER_URL).then(r=>r.json()).then(data=>{const used=data.count||0;const remaining=Math.max(0,SEATS_TOTAL-used);const numEl=document.getElementById('seatsNum');const lblEl=document.getElementById('seatsLabel');if(numEl){numEl.style.opacity='0';setTimeout(()=>{numEl.textContent=lang==='es'?'Solo '+remaining+' entradas disponibles':'Only '+remaining+' seats available';numEl.style.opacity='1'},200)}if(lblEl){lblEl.textContent=lang==='es'?'de '+SEATS_TOTAL+' plazas totales':'of '+SEATS_TOTAL+' total seats'}}).catch(()=>{});
 });
 </script>
 </body>
